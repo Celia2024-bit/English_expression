@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>scheme｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">scheme</h1><span class="tag" data-tone="通用">n. / v.</span></div>
+<div class="syll"><b class="stress">scheme</b></div>
+<div class="phon"><span class="ipa">/skiːm/</span><button type="button" class="speak" data-speak="scheme" title="朗读">▶ 发音</button></div>
+<p class="meaning">① 计划；方案（中性，尤其英式，如 pension scheme 养老金计划）。<br>② 阴谋；诡计（贬义）。动词 scheme：密谋，耍手段。<br>“诡计多端”的说法是形容词 scheming（爱耍心机的、诡计多端的，贬义）。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>ch 读 /k/（和 school、echo 一样）：/skiːm/。<br>好坏看上下文：a pension scheme 是中性的“方案”；a scheme to cheat sb 或 scheming 就是“耍心机”。</p></div>
+<p class="use"><strong>补充：</strong>a get-rich-quick scheme（一夜暴富的骗局）；a pyramid scheme（传销骗局）；a colour scheme（配色方案）；scheme against sb（密谋陷害）；scheme to do sth</p>
+<div class="examples"><div class="example"><div class="en">The company launched a new pension scheme.</div><div class="zh">公司推出了新的养老金计划。</div></div><div class="example"><div class="en">It sounded like a get-rich-quick scheme.</div><div class="zh">这听起来像是个一夜暴富的骗局。</div></div><div class="example"><div class="en">He is a scheming manager who plays people against each other.</div><div class="zh">他是个诡计多端的经理，总爱挑拨离间。</div></div></div>
+<div class="added">添加于 2026-11-04</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "scheme",
+  "word": "scheme",
+  "phonetic": "/skiːm/",
+  "pos": "n. / v.",
+  "syllables": "SCHEME",
+  "meaning": "① 计划；方案（中性，尤其英式，如 pension scheme 养老金计划）。\n② 阴谋；诡计（贬义）。动词 scheme：密谋，耍手段。\n“诡计多端”的说法是形容词 scheming（爱耍心机的、诡计多端的，贬义）。",
+  "mnemonic": "ch 读 /k/（和 school、echo 一样）：/skiːm/。\n好坏看上下文：a pension scheme 是中性的“方案”；a scheme to cheat sb 或 scheming 就是“耍心机”。",
+  "hard": false,
+  "note": "a get-rich-quick scheme（一夜暴富的骗局）；a pyramid scheme（传销骗局）；a colour scheme（配色方案）；scheme against sb（密谋陷害）；scheme to do sth",
+  "examples": [
+    {
+      "en": "The company launched a new pension scheme.",
+      "zh": "公司推出了新的养老金计划。"
+    },
+    {
+      "en": "It sounded like a get-rich-quick scheme.",
+      "zh": "这听起来像是个一夜暴富的骗局。"
+    },
+    {
+      "en": "He is a scheming manager who plays people against each other.",
+      "zh": "他是个诡计多端的经理，总爱挑拨离间。"
+    }
+  ],
+  "added": "2026-11-04"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

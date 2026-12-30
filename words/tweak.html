@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tweak｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card hard">
+<div class="hard-badge">重点词 · 反复复习</div>
+<div class="card-top"><h1 class="detail-title word">tweak</h1><span class="tag" data-tone="通用">v. / n.</span></div>
+<div class="syll"><b class="stress">tweak</b></div>
+<div class="phon"><span class="ipa">/twiːk/</span><button type="button" class="speak" data-speak="tweak" title="朗读">▶ 发音</button></div>
+<p class="meaning">微调；稍作修改（不大动）。名词指小改动。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>画面：用手指拧一下旋钮。tweak 原义是“拧、捏”，把旋钮轻轻拧一点点 → 微调。<br>对比 change（改变）：tweak 只动一点点，不大动。</p></div>
+<p class="use"><strong>补充：</strong>make a few tweaks to sth；tweak the settings / design / code</p>
+<div class="examples"><div class="example"><div class="en">I just made a few tweaks to the design.</div><div class="zh">我只是对设计做了几处小改动。</div></div><div class="example"><div class="en">Can you tweak the settings a bit?</div><div class="zh">你能把设置稍微调一下吗？</div></div><div class="example"><div class="en">A small tweak can make a big difference.</div><div class="zh">一个小改动可能带来很大变化。</div></div></div>
+<div class="added">添加于 2026-11-02</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "tweak",
+  "word": "tweak",
+  "phonetic": "/twiːk/",
+  "pos": "v. / n.",
+  "syllables": "TWEAK",
+  "meaning": "微调；稍作修改（不大动）。名词指小改动。",
+  "mnemonic": "画面：用手指拧一下旋钮。tweak 原义是“拧、捏”，把旋钮轻轻拧一点点 → 微调。\n对比 change（改变）：tweak 只动一点点，不大动。",
+  "hard": true,
+  "note": "make a few tweaks to sth；tweak the settings / design / code",
+  "examples": [
+    {
+      "en": "I just made a few tweaks to the design.",
+      "zh": "我只是对设计做了几处小改动。"
+    },
+    {
+      "en": "Can you tweak the settings a bit?",
+      "zh": "你能把设置稍微调一下吗？"
+    },
+    {
+      "en": "A small tweak can make a big difference.",
+      "zh": "一个小改动可能带来很大变化。"
+    }
+  ],
+  "added": "2026-11-02"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

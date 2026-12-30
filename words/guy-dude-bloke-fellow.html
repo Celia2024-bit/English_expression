@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>guy / dude / bloke / fellow｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">guy / dude / bloke / fellow</h1><span class="tag" data-tone="通用">n.</span></div>
+<div class="phon"><span class="ipa">/ɡaɪ/ · /duːd/ · /bloʊk/（英 /bləʊk/）· /ˈfeloʊ/（英 /ˈfeləʊ/）</span><button type="button" class="speak" data-speak="guy / dude / bloke / fellow" title="朗读">▶ 发音</button></div>
+<p class="meaning">都表示“家伙；男人”，区别在语气和地域：<br>guy：最通用、最常用的日常口语（英美都用）。复数 guys 还可泛指“大伙儿”，不分性别。<br>dude：偏美式口语，随意、有点酷，像“哥们儿”；也常当称呼或感叹（Dude, ...）。<br>bloke：英式口语（英国、澳洲），指普通男人，语气友好、接地气。<br>fellow：正式、老派（略带书面或复古色彩），指“男士；同伴”。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>语气由随意到正式：dude（美）/ bloke（英）→ guy（通用）→ fellow（正式、老派）。<br>fellow 更常见的现代用法是形容词，表示“同……的”：fellow students / citizens / passengers（同学 / 同胞 / 同乘的乘客）。</p></div>
+<p class="use"><strong>补充：</strong>a nice / decent guy；a good bloke（好人）；an old fellow（老先生）；fellow 还可指“（学术团体的）研究员、会员”（a research fellow）；you guys（你们大伙儿）</p>
+<div class="examples"><div class="example"><div class="en">He&#39;s a really nice guy.</div><div class="zh">他人真的很好。</div></div><div class="example"><div class="en">Dude, you won&#39;t believe what just happened!</div><div class="zh">哥们儿，你绝对想不到刚才发生了什么！</div></div><div class="example"><div class="en">He&#39;s a decent bloke once you get to know him.</div><div class="zh">熟了以后，他其实是个不错的家伙。（英式）</div></div><div class="example"><div class="en">The old fellow next door is very kind.</div><div class="zh">隔壁那位老先生人很好。（老派）</div></div></div>
+<div class="added">添加于 2026-11-04</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "guy-dude-bloke-fellow",
+  "word": "guy / dude / bloke / fellow",
+  "phonetic": "/ɡaɪ/ · /duːd/ · /bloʊk/（英 /bləʊk/）· /ˈfeloʊ/（英 /ˈfeləʊ/）",
+  "pos": "n.",
+  "syllables": "",
+  "meaning": "都表示“家伙；男人”，区别在语气和地域：\nguy：最通用、最常用的日常口语（英美都用）。复数 guys 还可泛指“大伙儿”，不分性别。\ndude：偏美式口语，随意、有点酷，像“哥们儿”；也常当称呼或感叹（Dude, ...）。\nbloke：英式口语（英国、澳洲），指普通男人，语气友好、接地气。\nfellow：正式、老派（略带书面或复古色彩），指“男士；同伴”。",
+  "mnemonic": "语气由随意到正式：dude（美）/ bloke（英）→ guy（通用）→ fellow（正式、老派）。\nfellow 更常见的现代用法是形容词，表示“同……的”：fellow students / citizens / passengers（同学 / 同胞 / 同乘的乘客）。",
+  "hard": false,
+  "note": "a nice / decent guy；a good bloke（好人）；an old fellow（老先生）；fellow 还可指“（学术团体的）研究员、会员”（a research fellow）；you guys（你们大伙儿）",
+  "examples": [
+    {
+      "en": "He's a really nice guy.",
+      "zh": "他人真的很好。"
+    },
+    {
+      "en": "Dude, you won't believe what just happened!",
+      "zh": "哥们儿，你绝对想不到刚才发生了什么！"
+    },
+    {
+      "en": "He's a decent bloke once you get to know him.",
+      "zh": "熟了以后，他其实是个不错的家伙。（英式）"
+    },
+    {
+      "en": "The old fellow next door is very kind.",
+      "zh": "隔壁那位老先生人很好。（老派）"
+    }
+  ],
+  "added": "2026-11-04"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>quote｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">quote</h1><span class="tag" data-tone="通用">v. / n.</span></div>
+<div class="phon"><span class="ipa">/kwoʊt/ (英 /kwəʊt/)</span><button type="button" class="speak" data-speak="quote" title="朗读">▶ 发音</button></div>
+<p class="meaning">引用（别人的话或文字）；名词 quote 也指“引文”，以及商业上的“报价”。</p>
+<p class="use"><strong>补充：</strong>quote sb / quote sth from...；a quote for the repairs（维修报价）；quotation marks 口语叫 quotes（引号）；正式地引用出处常用 cite</p>
+<div class="examples"><div class="example"><div class="en">She quoted a line from Shakespeare in her speech.</div><div class="zh">她在演讲中引用了莎士比亚的一句话。</div></div><div class="example"><div class="en">Can I quote you on that?</div><div class="zh">这句话我可以引用你的吗？</div></div><div class="example"><div class="en">Could you give me a quote for the repairs?</div><div class="zh">（报价）你能给我一个维修报价吗？</div></div></div>
+<div class="added">添加于 2026-11-02</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "quote",
+  "word": "quote",
+  "phonetic": "/kwoʊt/ (英 /kwəʊt/)",
+  "pos": "v. / n.",
+  "syllables": "",
+  "meaning": "引用（别人的话或文字）；名词 quote 也指“引文”，以及商业上的“报价”。",
+  "mnemonic": "",
+  "hard": false,
+  "note": "quote sb / quote sth from...；a quote for the repairs（维修报价）；quotation marks 口语叫 quotes（引号）；正式地引用出处常用 cite",
+  "examples": [
+    {
+      "en": "She quoted a line from Shakespeare in her speech.",
+      "zh": "她在演讲中引用了莎士比亚的一句话。"
+    },
+    {
+      "en": "Can I quote you on that?",
+      "zh": "这句话我可以引用你的吗？"
+    },
+    {
+      "en": "Could you give me a quote for the repairs?",
+      "zh": "（报价）你能给我一个维修报价吗？"
+    }
+  ],
+  "added": "2026-11-02"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mitigate｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">mitigate</h1><span class="tag" data-tone="通用">v.</span></div>
+<div class="syll"><b class="stress">mit</b>-i-gate</div>
+<div class="phon"><span class="ipa">/ˈmɪtɪɡeɪt/</span><button type="button" class="speak" data-speak="mitigate" title="朗读">▶ 发音</button></div>
+<p class="meaning">减轻；缓解（危害、影响、风险等的严重程度）。只是“减轻”，不等于“消除”。</p>
+<p class="use"><strong>补充：</strong>常见搭配：mitigate the risk / impact / effects of sth；名词 mitigation /ˌmɪtɪˈɡeɪʃn/（缓解、减轻）</p>
+<div class="examples"><div class="example"><div class="en">Planting trees can help mitigate the effects of climate change.</div><div class="zh">植树有助于减轻气候变化的影响。</div></div><div class="example"><div class="en">We added backups to mitigate the risk of data loss.</div><div class="zh">我们增加了备份，以降低数据丢失的风险。</div></div></div>
+<div class="added">添加于 2026-10-30</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "mitigate",
+  "word": "mitigate",
+  "phonetic": "/ˈmɪtɪɡeɪt/",
+  "pos": "v.",
+  "syllables": "MIT-i-gate",
+  "meaning": "减轻；缓解（危害、影响、风险等的严重程度）。只是“减轻”，不等于“消除”。",
+  "mnemonic": "",
+  "hard": false,
+  "note": "常见搭配：mitigate the risk / impact / effects of sth；名词 mitigation /ˌmɪtɪˈɡeɪʃn/（缓解、减轻）",
+  "examples": [
+    {
+      "en": "Planting trees can help mitigate the effects of climate change.",
+      "zh": "植树有助于减轻气候变化的影响。"
+    },
+    {
+      "en": "We added backups to mitigate the risk of data loss.",
+      "zh": "我们增加了备份，以降低数据丢失的风险。"
+    }
+  ],
+  "added": "2026-10-30"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

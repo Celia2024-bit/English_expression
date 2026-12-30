@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>blackmail｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">blackmail</h1><span class="tag" data-tone="通用">n. / v.</span></div>
+<div class="syll"><b class="stress">black</b>-mail</div>
+<div class="phon"><span class="ipa">/ˈblækmeɪl/</span><button type="button" class="speak" data-speak="blackmail" title="朗读">▶ 发音</button></div>
+<p class="meaning">敲诈；勒索（用揭露秘密、威胁等手段，逼人交钱或做事）。可作动词：blackmail sb (into doing sth)。这里的 mail 和“邮件”无关。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>词源：mail 在古苏格兰语里是“租金；贡金”（源自古北欧语 mál）。<br>whitemail：用银币正常交付的租金，即“正常的钱”。<br>blackmail：用牲畜、粮食等实物支付，或付给边境劫匪换取“保护”的钱，即被勒索的钱 → 后来专指敲诈勒索。<br>（邮件的 mail 来自古法语 male“袋子”，是另一个词。）</p></div>
+<p class="use"><strong>补充：</strong>blackmailer（敲诈者）；be blackmailed into doing sth（被胁迫去做某事）；emotional blackmail（情感绑架）；近义：extort（强取）</p>
+<div class="examples"><div class="example"><div class="en">He tried to blackmail her with the photos.</div><div class="zh">他想用这些照片勒索她。</div></div><div class="example"><div class="en">They were blackmailed into silence.</div><div class="zh">他们被胁迫保持沉默。</div></div><div class="example"><div class="en">That&#39;s emotional blackmail!</div><div class="zh">这是情感绑架！</div></div></div>
+<div class="added">添加于 2026-11-04</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "blackmail",
+  "word": "blackmail",
+  "phonetic": "/ˈblækmeɪl/",
+  "pos": "n. / v.",
+  "syllables": "BLACK-mail",
+  "meaning": "敲诈；勒索（用揭露秘密、威胁等手段，逼人交钱或做事）。可作动词：blackmail sb (into doing sth)。这里的 mail 和“邮件”无关。",
+  "mnemonic": "词源：mail 在古苏格兰语里是“租金；贡金”（源自古北欧语 mál）。\nwhitemail：用银币正常交付的租金，即“正常的钱”。\nblackmail：用牲畜、粮食等实物支付，或付给边境劫匪换取“保护”的钱，即被勒索的钱 → 后来专指敲诈勒索。\n（邮件的 mail 来自古法语 male“袋子”，是另一个词。）",
+  "hard": false,
+  "note": "blackmailer（敲诈者）；be blackmailed into doing sth（被胁迫去做某事）；emotional blackmail（情感绑架）；近义：extort（强取）",
+  "examples": [
+    {
+      "en": "He tried to blackmail her with the photos.",
+      "zh": "他想用这些照片勒索她。"
+    },
+    {
+      "en": "They were blackmailed into silence.",
+      "zh": "他们被胁迫保持沉默。"
+    },
+    {
+      "en": "That's emotional blackmail!",
+      "zh": "这是情感绑架！"
+    }
+  ],
+  "added": "2026-11-04"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vex｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">vex</h1><span class="tag" data-tone="通用">v. / adj.</span></div>
+<div class="syll"><b class="stress">vex</b> / <b class="stress">vex</b>-ing</div>
+<div class="phon"><span class="ipa">/veks/</span><button type="button" class="speak" data-speak="vex" title="朗读">▶ 发音</button></div>
+<p class="meaning">vex：使烦恼、使恼火、困扰（书面、较正式）。<br>vexing：令人烦恼的，棘手的。</p>
+<p class="use"><strong>补充：</strong>vexed question / issue（争论不休的难题）；名词 vexation（烦恼）；法语 vexer 指“伤害某人的感情、使不快”，比英语 vex 更偏冒犯</p>
+<div class="examples"><div class="example"><div class="en">It vexes me that nobody told me about the change.</div><div class="zh">没人告诉我这个变动，这让我很恼火。</div></div><div class="example"><div class="en">The vexing problem is still unsolved.</div><div class="zh">这个恼人的问题至今没解决。</div></div><div class="example"><div class="en">Whether to raise taxes is a vexed question.</div><div class="zh">要不要加税是个争论不休的难题。</div></div></div>
+<div class="added">添加于 2026-11-02</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "vex",
+  "word": "vex",
+  "phonetic": "/veks/",
+  "pos": "v. / adj.",
+  "syllables": "VEX / VEX-ing",
+  "meaning": "vex：使烦恼、使恼火、困扰（书面、较正式）。\nvexing：令人烦恼的，棘手的。",
+  "mnemonic": "",
+  "hard": false,
+  "note": "vexed question / issue（争论不休的难题）；名词 vexation（烦恼）；法语 vexer 指“伤害某人的感情、使不快”，比英语 vex 更偏冒犯",
+  "examples": [
+    {
+      "en": "It vexes me that nobody told me about the change.",
+      "zh": "没人告诉我这个变动，这让我很恼火。"
+    },
+    {
+      "en": "The vexing problem is still unsolved.",
+      "zh": "这个恼人的问题至今没解决。"
+    },
+    {
+      "en": "Whether to raise taxes is a vexed question.",
+      "zh": "要不要加税是个争论不休的难题。"
+    }
+  ],
+  "added": "2026-11-02"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

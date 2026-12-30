@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vicious circle / vicious cycle｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">vicious circle / vicious cycle</h1><span class="tag" data-tone="通用">n. phrase</span></div>
+<div class="phon"><span class="ipa">/ˌvɪʃəs ˈsɜːrkl/</span><button type="button" class="speak" data-speak="vicious circle / vicious cycle" title="朗读">▶ 发音</button></div>
+<p class="meaning">恶性循环：一件坏事导致另一件坏事，坏事反过来又加重最初的问题。<br>法语：un cercle vicieux</p>
+<p class="use"><strong>补充：</strong>circle 和 cycle 两种说法都常用；反义：virtuous circle / cycle 良性循环（法语 un cercle vertueux）；常搭配 break the vicious circle（打破恶性循环）/ get caught in a vicious circle（陷入恶性循环）</p>
+<div class="examples"><div class="example"><div class="en">Stress causes poor sleep, and poor sleep causes more stress — it’s a vicious circle.</div><div class="zh">压力导致睡不好，睡不好又带来更多压力，这是个恶性循环。</div></div><div class="example"><div class="en">How do we break the vicious cycle of debt?</div><div class="zh">我们怎样才能打破债务的恶性循环？</div></div></div>
+<div class="added">添加于 2026-11-02</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "vicious-circle",
+  "word": "vicious circle / vicious cycle",
+  "phonetic": "/ˌvɪʃəs ˈsɜːrkl/",
+  "pos": "n. phrase",
+  "syllables": "",
+  "meaning": "恶性循环：一件坏事导致另一件坏事，坏事反过来又加重最初的问题。\n法语：un cercle vicieux",
+  "mnemonic": "",
+  "hard": false,
+  "note": "circle 和 cycle 两种说法都常用；反义：virtuous circle / cycle 良性循环（法语 un cercle vertueux）；常搭配 break the vicious circle（打破恶性循环）/ get caught in a vicious circle（陷入恶性循环）",
+  "examples": [
+    {
+      "en": "Stress causes poor sleep, and poor sleep causes more stress — it’s a vicious circle.",
+      "zh": "压力导致睡不好，睡不好又带来更多压力，这是个恶性循环。"
+    },
+    {
+      "en": "How do we break the vicious cycle of debt?",
+      "zh": "我们怎样才能打破债务的恶性循环？"
+    }
+  ],
+  "added": "2026-11-02"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

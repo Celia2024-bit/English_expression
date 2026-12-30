@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>aristocracy｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">aristocracy</h1><span class="tag" data-tone="通用">n.</span></div>
+<div class="syll">a-ris-<b class="stress">toc</b>-ra-cy</div>
+<div class="phon"><span class="ipa">/ˌærəˈstɑːkrəsi/ (英 /ˌærɪˈstɒkrəsi/)</span><button type="button" class="speak" data-speak="aristocracy" title="朗读">▶ 发音</button></div>
+<p class="meaning">贵族阶层；贵族统治（一群人或一种制度）。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>aristo-（最好的）＋ -cracy（统治，同 democracy、bureaucracy）＝ “最好的人统治”→ 贵族统治。<br>对比 aristocrat（n. 贵族个人）：重音位置不同，aristocrat 重音在 RIS，aristocracy 重音在 TOC。</p></div>
+<p class="use"><strong>补充：</strong>重音在第四个音节 TOC；常见搭配：the landed aristocracy（土地贵族）、a member of the aristocracy（贵族成员）</p>
+<div class="examples"><div class="example"><div class="en">The aristocracy lost much of its power after the revolution.</div><div class="zh">革命之后，贵族阶层丧失了大部分权力。</div></div><div class="example"><div class="en">In the 18th century, the aristocracy owned most of the land.</div><div class="zh">18 世纪时，贵族阶层拥有大部分土地。</div></div><div class="example"><div class="en">She married into the aristocracy.</div><div class="zh">她嫁入了贵族阶层。</div></div></div>
+<div class="added">添加于 2026-11-03</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "aristocracy",
+  "word": "aristocracy",
+  "phonetic": "/ˌærəˈstɑːkrəsi/ (英 /ˌærɪˈstɒkrəsi/)",
+  "pos": "n.",
+  "syllables": "a-ris-TOC-ra-cy",
+  "meaning": "贵族阶层；贵族统治（一群人或一种制度）。",
+  "mnemonic": "aristo-（最好的）＋ -cracy（统治，同 democracy、bureaucracy）＝ “最好的人统治”→ 贵族统治。\n对比 aristocrat（n. 贵族个人）：重音位置不同，aristocrat 重音在 RIS，aristocracy 重音在 TOC。",
+  "hard": false,
+  "note": "重音在第四个音节 TOC；常见搭配：the landed aristocracy（土地贵族）、a member of the aristocracy（贵族成员）",
+  "examples": [
+    {
+      "en": "The aristocracy lost much of its power after the revolution.",
+      "zh": "革命之后，贵族阶层丧失了大部分权力。"
+    },
+    {
+      "en": "In the 18th century, the aristocracy owned most of the land.",
+      "zh": "18 世纪时，贵族阶层拥有大部分土地。"
+    },
+    {
+      "en": "She married into the aristocracy.",
+      "zh": "她嫁入了贵族阶层。"
+    }
+  ],
+  "added": "2026-11-03"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

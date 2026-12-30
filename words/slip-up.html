@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>slip up｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card hard">
+<div class="hard-badge">重点词 · 反复复习</div>
+<div class="card-top"><h1 class="detail-title word">slip up</h1><span class="tag" data-tone="通用">phr. v. / n. (slip-up)</span></div>
+<div class="phon"><span class="ipa">/slɪp ʌp/</span><button type="button" class="speak" data-speak="slip up" title="朗读">▶ 发音</button></div>
+<p class="meaning">犯小错误；出小差错；疏忽失误（不是大错，多因不留神）。名词写作 slip-up。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>和 errant 是一家：err（v. 犯错，书面）→ errant（走偏的）；slip up 是同样意思的口语说法，指“滑了一下”的小失误。</p></div>
+<p class="use"><strong>补充：</strong>make a slip-up（出个小差错）；slip up on sth（在某事上出错）；更书面：to err is human（人非圣贤）</p>
+<div class="examples"><div class="example"><div class="en">I slipped up and sent the email to the wrong person.</div><div class="zh">我一不留神把邮件发给了错的人。</div></div><div class="example"><div class="en">One slip-up could cost us the contract.</div><div class="zh">一个小失误就可能让我们丢掉合同。</div></div><div class="example"><div class="en">Even experts slip up sometimes.</div><div class="zh">就连专家有时也会出小差错。</div></div></div>
+<div class="added">添加于 2026-11-03</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "slip-up",
+  "word": "slip up",
+  "phonetic": "/slɪp ʌp/",
+  "pos": "phr. v. / n. (slip-up)",
+  "syllables": "",
+  "meaning": "犯小错误；出小差错；疏忽失误（不是大错，多因不留神）。名词写作 slip-up。",
+  "mnemonic": "和 errant 是一家：err（v. 犯错，书面）→ errant（走偏的）；slip up 是同样意思的口语说法，指“滑了一下”的小失误。",
+  "hard": true,
+  "note": "make a slip-up（出个小差错）；slip up on sth（在某事上出错）；更书面：to err is human（人非圣贤）",
+  "examples": [
+    {
+      "en": "I slipped up and sent the email to the wrong person.",
+      "zh": "我一不留神把邮件发给了错的人。"
+    },
+    {
+      "en": "One slip-up could cost us the contract.",
+      "zh": "一个小失误就可能让我们丢掉合同。"
+    },
+    {
+      "en": "Even experts slip up sometimes.",
+      "zh": "就连专家有时也会出小差错。"
+    }
+  ],
+  "added": "2026-11-03"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

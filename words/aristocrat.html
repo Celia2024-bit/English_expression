@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>aristocrat｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">aristocrat</h1><span class="tag" data-tone="通用">n.</span></div>
+<div class="syll">a-<b class="stress">ris</b>-to-crat</div>
+<div class="phon"><span class="ipa">/əˈrɪstəkræt/ (英 /ˈærɪstəkræt/)</span><button type="button" class="speak" data-speak="aristocrat" title="朗读">▶ 发音</button></div>
+<p class="meaning">贵族（指一个人）。形容词 aristocratic：贵族的、高贵优雅的。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>aristo-（希腊语 aristos＝最好的）＋ -crat（……统治的人，同 democrat、bureaucrat）＝ “最好的人中的统治者”→ 贵族。<br>对比 aristocracy（n. 贵族阶层、贵族统治）：-crat 指人，-cracy 指制度或阶层。</p></div>
+<p class="use"><strong>补充：</strong>重音在第二个音节 RIS；形容词 aristocratic /ˌærɪstəˈkrætɪk/</p>
+<div class="examples"><div class="example"><div class="en">The aristocrat lived in a huge country house.</div><div class="zh">这位贵族住在一座巨大的乡间庄园里。</div></div><div class="example"><div class="en">She dresses like an aristocrat.</div><div class="zh">她穿着打扮像个贵族。</div></div><div class="example"><div class="en">He was born into an old aristocratic family.</div><div class="zh">他出生在一个古老的贵族家庭。</div></div></div>
+<div class="added">添加于 2026-11-03</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "aristocrat",
+  "word": "aristocrat",
+  "phonetic": "/əˈrɪstəkræt/ (英 /ˈærɪstəkræt/)",
+  "pos": "n.",
+  "syllables": "a-RIS-to-crat",
+  "meaning": "贵族（指一个人）。形容词 aristocratic：贵族的、高贵优雅的。",
+  "mnemonic": "aristo-（希腊语 aristos＝最好的）＋ -crat（……统治的人，同 democrat、bureaucrat）＝ “最好的人中的统治者”→ 贵族。\n对比 aristocracy（n. 贵族阶层、贵族统治）：-crat 指人，-cracy 指制度或阶层。",
+  "hard": false,
+  "note": "重音在第二个音节 RIS；形容词 aristocratic /ˌærɪstəˈkrætɪk/",
+  "examples": [
+    {
+      "en": "The aristocrat lived in a huge country house.",
+      "zh": "这位贵族住在一座巨大的乡间庄园里。"
+    },
+    {
+      "en": "She dresses like an aristocrat.",
+      "zh": "她穿着打扮像个贵族。"
+    },
+    {
+      "en": "He was born into an old aristocratic family.",
+      "zh": "他出生在一个古老的贵族家庭。"
+    }
+  ],
+  "added": "2026-11-03"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

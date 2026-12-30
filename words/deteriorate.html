@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>deteriorate｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">deteriorate</h1><span class="tag" data-tone="通用">v.</span></div>
+<div class="syll">de-<b class="stress">tir</b>-i-o-rate</div>
+<div class="phon"><span class="ipa">/dɪˈtɪriəreɪt/（英 /dɪˈtɪəriəreɪt/）</span><button type="button" class="speak" data-speak="deteriorate" title="朗读">▶ 发音</button></div>
+<p class="meaning">恶化；变坏；衰退（逐渐变得更差）。可以看作 get worse 的正式、书面说法。名词 deterioration：恶化、退化。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>来自拉丁语 deterior（更差的）→ 变得更差。<br>正式程度：get worse（口语、通用）→ worsen（较正式）→ deteriorate（正式，强调一步步变糟）。</p></div>
+<p class="use"><strong>补充：</strong>常见主语：health / weather / situation / relationship / quality；常见搭配：deteriorate rapidly / sharply / further；a deteriorating situation；反义：improve</p>
+<div class="examples"><div class="example"><div class="en">His health has deteriorated rapidly in recent months.</div><div class="zh">他的健康状况近几个月急剧恶化。</div></div><div class="example"><div class="en">The weather is expected to deteriorate overnight.</div><div class="zh">预计夜间天气会转坏。</div></div><div class="example"><div class="en">Relations between the two countries have deteriorated.</div><div class="zh">两国关系已经恶化。</div></div></div>
+<div class="added">添加于 2026-11-04</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "deteriorate",
+  "word": "deteriorate",
+  "phonetic": "/dɪˈtɪriəreɪt/（英 /dɪˈtɪəriəreɪt/）",
+  "pos": "v.",
+  "syllables": "de-TIR-i-o-rate",
+  "meaning": "恶化；变坏；衰退（逐渐变得更差）。可以看作 get worse 的正式、书面说法。名词 deterioration：恶化、退化。",
+  "mnemonic": "来自拉丁语 deterior（更差的）→ 变得更差。\n正式程度：get worse（口语、通用）→ worsen（较正式）→ deteriorate（正式，强调一步步变糟）。",
+  "hard": false,
+  "note": "常见主语：health / weather / situation / relationship / quality；常见搭配：deteriorate rapidly / sharply / further；a deteriorating situation；反义：improve",
+  "examples": [
+    {
+      "en": "His health has deteriorated rapidly in recent months.",
+      "zh": "他的健康状况近几个月急剧恶化。"
+    },
+    {
+      "en": "The weather is expected to deteriorate overnight.",
+      "zh": "预计夜间天气会转坏。"
+    },
+    {
+      "en": "Relations between the two countries have deteriorated.",
+      "zh": "两国关系已经恶化。"
+    }
+  ],
+  "added": "2026-11-04"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>preface｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">preface</h1><span class="tag" data-tone="通用">v. / n.</span></div>
+<div class="syll"><b class="stress">pref</b>-ace</div>
+<div class="phon"><span class="ipa">/ˈprefəs/</span><button type="button" class="speak" data-speak="preface" title="朗读">▶ 发音</button></div>
+<p class="meaning">v. 以……作为开场；先说……再说正题（preface sth with / by doing sth）。<br>n. 序言、前言。</p>
+<p class="use"><strong>补充：</strong>preface sth with sth（以某物开头）；preface sth by doing sth（先做某事作为开场）；preface 通常由作者自己写，foreword 常由别人写</p>
+<div class="examples"><div class="example"><div class="en">He prefaced his remarks with a joke.</div><div class="zh">他以一个笑话作为发言的开场。</div></div><div class="example"><div class="en">She prefaced her talk by thanking the organizers.</div><div class="zh">她先感谢了组织者，然后才开始演讲。</div></div><div class="example"><div class="en">The author wrote a short preface to the new edition.</div><div class="zh">作者为新版写了一篇简短的序言。</div></div></div>
+<div class="added">添加于 2026-11-03</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "preface",
+  "word": "preface",
+  "phonetic": "/ˈprefəs/",
+  "pos": "v. / n.",
+  "syllables": "PREF-ace",
+  "meaning": "v. 以……作为开场；先说……再说正题（preface sth with / by doing sth）。\nn. 序言、前言。",
+  "mnemonic": "",
+  "hard": false,
+  "note": "preface sth with sth（以某物开头）；preface sth by doing sth（先做某事作为开场）；preface 通常由作者自己写，foreword 常由别人写",
+  "examples": [
+    {
+      "en": "He prefaced his remarks with a joke.",
+      "zh": "他以一个笑话作为发言的开场。"
+    },
+    {
+      "en": "She prefaced her talk by thanking the organizers.",
+      "zh": "她先感谢了组织者，然后才开始演讲。"
+    },
+    {
+      "en": "The author wrote a short preface to the new edition.",
+      "zh": "作者为新版写了一篇简短的序言。"
+    }
+  ],
+  "added": "2026-11-03"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

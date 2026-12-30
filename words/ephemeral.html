@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ephemeral｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card hard">
+<div class="hard-badge">重点词 · 反复复习</div>
+<div class="card-top"><h1 class="detail-title word">ephemeral</h1><span class="tag" data-tone="通用">adj.</span></div>
+<div class="syll">e-<b class="stress">phem</b>-er-al</div>
+<div class="phon"><span class="ipa">/ɪˈfemərəl/</span><button type="button" class="speak" data-speak="ephemeral" title="朗读">▶ 发音</button></div>
+<p class="meaning">短暂的；转瞬即逝的；朝生暮死的（只存在很短的一段时间）。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>① 词源：希腊语 ephēmeros ＝ epi（在）＋ hēmera（日子）＝ 只持续一天。<br>② 画面：蜉蝣 mayfly，成虫通常只能活一两天；昆虫学里蜉蝣目就叫 Ephemeroptera。<br>③ 谐音：e-FEM-er-al ≈ “一飞没了”：一飞就没了，所以短暂。<br>④ 重音在第二个音节 PHEM。<br>⑤ 同族：ephemera（n. 票根、传单等一次性纸质品）。</p></div>
+<p class="use"><strong>补充：</strong>近义：fleeting / transient / short-lived；反义：eternal / permanent / lasting；常见搭配：ephemeral fame / beauty / pleasure</p>
+<div class="examples"><div class="example"><div class="en">Fame can be ephemeral.</div><div class="zh">名声可能转瞬即逝。</div></div><div class="example"><div class="en">Social media trends are ephemeral; they disappear within days.</div><div class="zh">社交媒体上的潮流稍纵即逝，几天内就消失了。</div></div><div class="example"><div class="en">The beauty of cherry blossoms is ephemeral.</div><div class="zh">樱花的美丽转瞬即逝。</div></div></div>
+<div class="added">添加于 2026-11-02</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "ephemeral",
+  "word": "ephemeral",
+  "phonetic": "/ɪˈfemərəl/",
+  "pos": "adj.",
+  "syllables": "e-PHEM-er-al",
+  "meaning": "短暂的；转瞬即逝的；朝生暮死的（只存在很短的一段时间）。",
+  "mnemonic": "① 词源：希腊语 ephēmeros ＝ epi（在）＋ hēmera（日子）＝ 只持续一天。\n② 画面：蜉蝣 mayfly，成虫通常只能活一两天；昆虫学里蜉蝣目就叫 Ephemeroptera。\n③ 谐音：e-FEM-er-al ≈ “一飞没了”：一飞就没了，所以短暂。\n④ 重音在第二个音节 PHEM。\n⑤ 同族：ephemera（n. 票根、传单等一次性纸质品）。",
+  "hard": true,
+  "note": "近义：fleeting / transient / short-lived；反义：eternal / permanent / lasting；常见搭配：ephemeral fame / beauty / pleasure",
+  "examples": [
+    {
+      "en": "Fame can be ephemeral.",
+      "zh": "名声可能转瞬即逝。"
+    },
+    {
+      "en": "Social media trends are ephemeral; they disappear within days.",
+      "zh": "社交媒体上的潮流稍纵即逝，几天内就消失了。"
+    },
+    {
+      "en": "The beauty of cherry blossoms is ephemeral.",
+      "zh": "樱花的美丽转瞬即逝。"
+    }
+  ],
+  "added": "2026-11-02"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

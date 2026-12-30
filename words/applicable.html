@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>applicable｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">applicable</h1><span class="tag" data-tone="通用">adj.</span></div>
+<div class="syll">ap-<b class="stress">plic</b>-a-ble</div>
+<div class="phon"><span class="ipa">/əˈplɪkəbl/ (英也读 /ˈæplɪkəbl/)</span><button type="button" class="speak" data-speak="applicable" title="朗读">▶ 发音</button></div>
+<p class="meaning">适用的；可应用的（规则、方法、规定适用于某对象）。</p>
+<p class="use"><strong>补充：</strong>applicable to sth（适用于……）；if applicable（如适用的话）；not applicable（不适用，表格里常写 N/A）；动词 apply，名词 application</p>
+<div class="examples"><div class="example"><div class="en">This rule is applicable to all employees.</div><div class="zh">这条规定适用于所有员工。</div></div><div class="example"><div class="en">Please fill in your tax number, if applicable.</div><div class="zh">如适用，请填写您的税号。</div></div><div class="example"><div class="en">The same method is applicable to other problems.</div><div class="zh">同样的方法也适用于其他问题。</div></div></div>
+<div class="added">添加于 2026-11-02</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "applicable",
+  "word": "applicable",
+  "phonetic": "/əˈplɪkəbl/ (英也读 /ˈæplɪkəbl/)",
+  "pos": "adj.",
+  "syllables": "ap-PLIC-a-ble",
+  "meaning": "适用的；可应用的（规则、方法、规定适用于某对象）。",
+  "mnemonic": "",
+  "hard": false,
+  "note": "applicable to sth（适用于……）；if applicable（如适用的话）；not applicable（不适用，表格里常写 N/A）；动词 apply，名词 application",
+  "examples": [
+    {
+      "en": "This rule is applicable to all employees.",
+      "zh": "这条规定适用于所有员工。"
+    },
+    {
+      "en": "Please fill in your tax number, if applicable.",
+      "zh": "如适用，请填写您的税号。"
+    },
+    {
+      "en": "The same method is applicable to other problems.",
+      "zh": "同样的方法也适用于其他问题。"
+    }
+  ],
+  "added": "2026-11-02"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

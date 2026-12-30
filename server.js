@@ -3,16 +3,17 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
-const {ID_RE, normalize, validate, renderSection} = require('./lib/render');
+const {ID_RE, normalize, validate, renderSection, normalizeWord, validateWord, renderWordPage} = require('./lib/render');
 
 const ROOT = __dirname;
 const PORT = Number(process.env.PORT) || 8787;
 const SECTIONS = path.join(ROOT, 'sections');
 const CATALOG = path.join(ROOT, 'categories.json');
-const WORDS = path.join(ROOT, 'words.json');
+const WORD_DIR = path.join(ROOT, 'words');
+const WORD_ORDER = path.join(ROOT, 'words-order.json');
 
 const MIME = {'.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8'};
-const STATIC_ROOT_FILES = new Set(['index.html', 'style.css', 'app.js', 'categories.json', 'words.json']);
+const STATIC_ROOT_FILES = new Set(['index.html', 'style.css', 'app.js', 'categories.json', 'words-order.json']);
 
 class HttpError extends Error {
   constructor(status, message) { super(message); this.status = status; }
@@ -120,43 +121,69 @@ async function handleWords(req, res) {
   if (!/^application\/json\b/i.test(req.headers['content-type'] || '')) throw new HttpError(415, '需要 application/json');
   let payload;
   try { payload = JSON.parse(await readBody(req)); } catch (e) { if (e instanceof HttpError) throw e; throw new HttpError(400, 'JSON 解析失败'); }
-  if (!payload || !Array.isArray(payload.words) || payload.words.length > 5000) throw new HttpError(400, '生词数据格式不对');
-  const seen = new Set();
-  const words = payload.words.map(w => {
-    const id = str(w && w.id, 80);
-    const word = str(w && w.word, 100);
-    const meaning = str(w && w.meaning, 1000);
-    if (!ID_RE.test(id)) throw new HttpError(400, '生词 id 不合法：' + id);
-    if (seen.has(id)) throw new HttpError(400, '生词 id 重复：' + id);
-    seen.add(id);
-    if (!word || !meaning) throw new HttpError(400, `${id}: 缺少单词或释义`);
-    const added = str(w.added, 10);
-    return {
-      id, word,
-      phonetic: str(w.phonetic, 100),
-      pos: str(w.pos, 50),
-      syllables: str(w.syllables, 100),
-      meaning,
-      mnemonic: str(w.mnemonic, 1500),
-      hard: w.hard === true,
-      note: str(w.note, 500),
-      examples: (Array.isArray(w.examples) ? w.examples : []).slice(0, 10)
-        .map(e => ({en: str(e && e.en, 500), zh: str(e && e.zh, 500)})).filter(e => e.en || e.zh),
-      added: /^\d{4}-\d{2}-\d{2}$/.test(added) ? added : ''
-    };
-  });
-  if (fs.existsSync(WORDS)) fs.copyFileSync(WORDS, WORDS + '.bak');
-  const tmp = WORDS + '.tmp';
-  fs.writeFileSync(tmp, JSON.stringify({words}, null, 2) + '\n', 'utf8');
-  fs.renameSync(tmp, WORDS);
-  send(res, 200, {ok: true, count: words.length});
+  if (!payload || !Array.isArray(payload.order) || payload.order.length > 5000) throw new HttpError(400, '生词数据格式不对');
+  for (const id of payload.order) if (typeof id !== 'string' || !ID_RE.test(id)) throw new HttpError(400, '生词 id 不合法：' + id);
+  const order = [...new Set(payload.order)];
+  const referenced = new Set(order);
+  const wordFile = id => path.join(WORD_DIR, id + '.html');
+
+  const incoming = {};
+  for (const [id, raw] of Object.entries(payload.words || {})) {
+    if (!referenced.has(id)) continue;
+    const d = normalizeWord({...raw, id});
+    const err = validateWord(d);
+    if (err) throw new HttpError(400, `${id}: ${err}`);
+    if (fs.existsSync(wordFile(id))) throw new HttpError(409, `words/${id}.html 已存在，请换一个单词名称`);
+    incoming[id] = d;
+  }
+  const updates = {};
+  for (const [id, raw] of Object.entries(payload.updated || {})) {
+    if (!referenced.has(id) || incoming[id]) continue;
+    if (!fs.existsSync(wordFile(id))) throw new HttpError(400, `找不到 words/${id}.html`);
+    const d = normalizeWord({...raw, id});
+    const err = validateWord(d);
+    if (err) throw new HttpError(400, `${id}: ${err}`);
+    updates[id] = d;
+  }
+  for (const id of referenced) {
+    if (!incoming[id] && !fs.existsSync(wordFile(id))) throw new HttpError(400, `找不到 words/${id}.html`);
+  }
+
+  fs.mkdirSync(WORD_DIR, {recursive: true});
+  for (const d of Object.values(incoming)) fs.writeFileSync(wordFile(d.id), renderWordPage(d), 'utf8');
+
+  const historyDir = path.join(WORD_DIR, '_history');
+  for (const d of Object.values(updates)) {
+    fs.mkdirSync(historyDir, {recursive: true});
+    fs.copyFileSync(wordFile(d.id), path.join(historyDir, `${d.id}.${Date.now()}.html`));
+    fs.writeFileSync(wordFile(d.id), renderWordPage(d), 'utf8');
+  }
+
+  if (fs.existsSync(WORD_ORDER)) fs.copyFileSync(WORD_ORDER, WORD_ORDER + '.bak');
+  const tmp = WORD_ORDER + '.tmp';
+  fs.writeFileSync(tmp, JSON.stringify({words: order}, null, 2) + '\n', 'utf8');
+  fs.renameSync(tmp, WORD_ORDER);
+
+  const trashed = [];
+  const trashDir = path.join(WORD_DIR, '_deleted');
+  for (const f of fs.readdirSync(WORD_DIR)) {
+    if (!f.endsWith('.html')) continue;
+    const id = f.slice(0, -5);
+    if (referenced.has(id)) continue;
+    fs.mkdirSync(trashDir, {recursive: true});
+    let dest = path.join(trashDir, f);
+    if (fs.existsSync(dest)) dest = path.join(trashDir, `${id}.${Date.now()}.html`);
+    fs.renameSync(path.join(WORD_DIR, f), dest);
+    trashed.push(id);
+  }
+  send(res, 200, {ok: true, trashed, updated: Object.keys(updates)});
 }
 
 function serveStatic(req, res, pathname) {
   let rel = decodeURIComponent(pathname).replace(/^\/+/, '');
   if (rel === '') rel = 'index.html';
-  const isSection = /^sections\/[a-z0-9][a-z0-9-]*\.html$/.test(rel);
-  if (!isSection && !STATIC_ROOT_FILES.has(rel)) return send(res, 404, 'Not found', 'text/plain; charset=utf-8');
+  const isPage = /^(sections|words)\/[a-z0-9][a-z0-9-]*\.html$/.test(rel);
+  if (!isPage &&!STATIC_ROOT_FILES.has(rel)) return send(res, 404, 'Not found', 'text/plain; charset=utf-8');
   fs.readFile(path.join(ROOT, rel), (err, data) => {
     if (err) return send(res, 404, 'Not found', 'text/plain; charset=utf-8');
     send(res, 200, data, MIME[path.extname(rel)] || 'application/octet-stream');

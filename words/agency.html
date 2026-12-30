@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>agency / agent｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">agency / agent</h1><span class="tag" data-tone="通用">n.</span></div>
+<div class="phon"><span class="ipa">/ˈeɪdʒənsi/ · /ˈeɪdʒənt/</span><button type="button" class="speak" data-speak="agency / agent" title="朗读">▶ 发音</button></div>
+<p class="meaning">agency：自主权；能动性（自己做选择、采取行动并影响结果的能力）。<br>agent：有自主行动能力的“行动主体”（在这个意义上不是“代理人”，而是自己做决定、采取行动的人）。<br>agency 另有常见义“机构；代理机构”：a travel agency（旅行社）。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>词根 ag- / act-（做、行动）：agent ＝ 做事的人，agency ＝ 做事的能力。<br>have agency over your life ＝ 能自己掌控自己的人生。</p></div>
+<p class="use"><strong>补充：</strong>搭配：have / take / lack agency；give sb agency；a sense of agency（掌控感）；human agency（人的能动性）；a moral agent（道德主体）；an AI agent（能自主行动的智能体）；作“机构”：a government / advertising agency</p>
+<div class="examples"><div class="example"><div class="en">Children need to feel they have agency over their own lives.</div><div class="zh">孩子需要觉得自己能掌控自己的生活。</div></div><div class="example"><div class="en">The new policy gives patients more agency in their treatment.</div><div class="zh">新政策让患者在治疗中有更多自主权。</div></div><div class="example"><div class="en">Characters with no agency just let things happen to them.</div><div class="zh">没有能动性的角色只会任由事情发生在自己身上。</div></div></div>
+<div class="added">添加于 2026-11-04</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "agency",
+  "word": "agency / agent",
+  "phonetic": "/ˈeɪdʒənsi/ · /ˈeɪdʒənt/",
+  "pos": "n.",
+  "syllables": "",
+  "meaning": "agency：自主权；能动性（自己做选择、采取行动并影响结果的能力）。\nagent：有自主行动能力的“行动主体”（在这个意义上不是“代理人”，而是自己做决定、采取行动的人）。\nagency 另有常见义“机构；代理机构”：a travel agency（旅行社）。",
+  "mnemonic": "词根 ag- / act-（做、行动）：agent ＝ 做事的人，agency ＝ 做事的能力。\nhave agency over your life ＝ 能自己掌控自己的人生。",
+  "hard": false,
+  "note": "搭配：have / take / lack agency；give sb agency；a sense of agency（掌控感）；human agency（人的能动性）；a moral agent（道德主体）；an AI agent（能自主行动的智能体）；作“机构”：a government / advertising agency",
+  "examples": [
+    {
+      "en": "Children need to feel they have agency over their own lives.",
+      "zh": "孩子需要觉得自己能掌控自己的生活。"
+    },
+    {
+      "en": "The new policy gives patients more agency in their treatment.",
+      "zh": "新政策让患者在治疗中有更多自主权。"
+    },
+    {
+      "en": "Characters with no agency just let things happen to them.",
+      "zh": "没有能动性的角色只会任由事情发生在自己身上。"
+    }
+  ],
+  "added": "2026-11-04"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

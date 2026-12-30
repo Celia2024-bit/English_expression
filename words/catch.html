@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>a catch｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">a catch</h1><span class="tag" data-tone="通用">n.</span></div>
+<div class="phon"><span class="ipa">/kætʃ/</span><button type="button" class="speak" data-speak="a catch" title="朗读">▶ 发音</button></div>
+<p class="meaning">值得追求的人；抢手的对象（尤指理想的恋爱或结婚对象：条件好、有魅力）。常说 a good catch / a real catch。<br>另一个常见义：“隐藏的陷阱；附带的麻烦”（What’s the catch?）。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>联想钓鱼：钓到一条大鱼 → 抓到了个宝贝，所以 a catch ＝ 值得抓住的人。</p></div>
+<p class="use"><strong>补充：</strong>常见搭配：a good / great / real catch；a catch for sb；What’s the catch?（有什么陷阱？）</p>
+<div class="examples"><div class="example"><div class="en">He&#39;s a real catch — smart, kind and funny.</div><div class="zh">他真是个难得的好对象——聪明、善良又幽默。</div></div><div class="example"><div class="en">You&#39;d be lucky to land a catch like her.</div><div class="zh">能追到她这样的人是你的福气。</div></div><div class="example"><div class="en">It sounds too good to be true. What&#39;s the catch?</div><div class="zh">听起来好得不像真的，有什么陷阱？</div></div></div>
+<div class="added">添加于 2026-11-04</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "catch",
+  "word": "a catch",
+  "phonetic": "/kætʃ/",
+  "pos": "n.",
+  "syllables": "",
+  "meaning": "值得追求的人；抢手的对象（尤指理想的恋爱或结婚对象：条件好、有魅力）。常说 a good catch / a real catch。\n另一个常见义：“隐藏的陷阱；附带的麻烦”（What’s the catch?）。",
+  "mnemonic": "联想钓鱼：钓到一条大鱼 → 抓到了个宝贝，所以 a catch ＝ 值得抓住的人。",
+  "hard": false,
+  "note": "常见搭配：a good / great / real catch；a catch for sb；What’s the catch?（有什么陷阱？）",
+  "examples": [
+    {
+      "en": "He's a real catch — smart, kind and funny.",
+      "zh": "他真是个难得的好对象——聪明、善良又幽默。"
+    },
+    {
+      "en": "You'd be lucky to land a catch like her.",
+      "zh": "能追到她这样的人是你的福气。"
+    },
+    {
+      "en": "It sounds too good to be true. What's the catch?",
+      "zh": "听起来好得不像真的，有什么陷阱？"
+    }
+  ],
+  "added": "2026-11-04"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>inadvertent｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card hard">
+<div class="hard-badge">重点词 · 反复复习</div>
+<div class="card-top"><h1 class="detail-title word">inadvertent</h1><span class="tag" data-tone="通用">adj.</span></div>
+<div class="syll">in-ad-<b class="stress">ver</b>-tent</div>
+<div class="phon"><span class="ipa">/ˌɪnədˈvɜːrtənt/</span><button type="button" class="speak" data-speak="inadvertent" title="朗读">▶ 发音</button></div>
+<p class="meaning">无意的；不经意造成的（多指疏忽导致的错误或后果，较正式）。副词 inadvertently；反义词 deliberate / intentional。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>in-（不）＋ advertent（留心的）＝ 不留心的 → 无意的。</p></div>
+<p class="use"><strong>补充：</strong>常见搭配：inadvertent error / omission / disclosure；inadvertently + 动词（不小心地……）；反义：deliberate / intentional</p>
+<div class="examples"><div class="example"><div class="en">I inadvertently deleted the wrong file.</div><div class="zh">我不小心删错了文件。</div></div><div class="example"><div class="en">The mistake was inadvertent, not deliberate.</div><div class="zh">这个错误是无心之失，不是故意的。</div></div></div>
+<div class="added">添加于 2026-11-02</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "inadvertent",
+  "word": "inadvertent",
+  "phonetic": "/ˌɪnədˈvɜːrtənt/",
+  "pos": "adj.",
+  "syllables": "in-ad-VER-tent",
+  "meaning": "无意的；不经意造成的（多指疏忽导致的错误或后果，较正式）。副词 inadvertently；反义词 deliberate / intentional。",
+  "mnemonic": "in-（不）＋ advertent（留心的）＝ 不留心的 → 无意的。",
+  "hard": true,
+  "note": "常见搭配：inadvertent error / omission / disclosure；inadvertently + 动词（不小心地……）；反义：deliberate / intentional",
+  "examples": [
+    {
+      "en": "I inadvertently deleted the wrong file.",
+      "zh": "我不小心删错了文件。"
+    },
+    {
+      "en": "The mistake was inadvertent, not deliberate.",
+      "zh": "这个错误是无心之失，不是故意的。"
+    }
+  ],
+  "added": "2026-11-02"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

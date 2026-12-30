@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>causal｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">causal</h1><span class="tag" data-tone="通用">adj.</span></div>
+<div class="syll"><b class="stress">cau</b>-sal</div>
+<div class="phon"><span class="ipa">/ˈkɔːzl/</span><button type="button" class="speak" data-speak="causal" title="朗读">▶ 发音</button></div>
+<p class="meaning">因果的；表示因果关系的。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>cause（原因）＋ -al（形容词后缀）＝ 因果的。<br>别和 casual /ˈkæʒuəl/（随意的、休闲的）混：causal 里有 cau，和 cause 一样。</p></div>
+<p class="use"><strong>补充：</strong>a causal link / relationship / factor；名词 causality / causation（因果关系）；Correlation does not imply causation（相关不等于因果）；易混：casual</p>
+<div class="examples"><div class="example"><div class="en">There is a causal link between smoking and lung cancer.</div><div class="zh">吸烟和肺癌之间存在因果关系。</div></div><div class="example"><div class="en">Correlation does not imply a causal relationship.</div><div class="zh">相关并不意味着存在因果关系。</div></div></div>
+<div class="added">添加于 2026-11-02</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "causal",
+  "word": "causal",
+  "phonetic": "/ˈkɔːzl/",
+  "pos": "adj.",
+  "syllables": "CAU-sal",
+  "meaning": "因果的；表示因果关系的。",
+  "mnemonic": "cause（原因）＋ -al（形容词后缀）＝ 因果的。\n别和 casual /ˈkæʒuəl/（随意的、休闲的）混：causal 里有 cau，和 cause 一样。",
+  "hard": false,
+  "note": "a causal link / relationship / factor；名词 causality / causation（因果关系）；Correlation does not imply causation（相关不等于因果）；易混：casual",
+  "examples": [
+    {
+      "en": "There is a causal link between smoking and lung cancer.",
+      "zh": "吸烟和肺癌之间存在因果关系。"
+    },
+    {
+      "en": "Correlation does not imply a causal relationship.",
+      "zh": "相关并不意味着存在因果关系。"
+    }
+  ],
+  "added": "2026-11-02"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

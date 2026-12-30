@@ -9,7 +9,9 @@ const state = {
   store: new Map(),   // id -> 表达数据
   pending: new Set(), // 还没写入磁盘的新表达 id
   modified: new Set(),// 已存在、被修改过的表达 id
-  words: [],          // 生词本
+  words: [],          // 生词本（按顺序文件排列）
+  wordsPending: new Set(),   // 还没写入磁盘的新生词 id
+  wordsModified: new Set(),  // 已存在、被修改过的生词 id
   dirty: false,
   wordsDirty: false,
   editing: false,
@@ -32,6 +34,18 @@ async function loadExpression(id) {
   }
 }
 
+async function loadWord(id) {
+  try {
+    const res = await fetch(`words/${encodeURIComponent(id)}.html`, {cache: 'no-store'});
+    if (!res.ok) throw new Error(res.status);
+    const m = /<script type="application\/json" id="word-data">([\s\S]*?)<\/script>/.exec(await res.text());
+    if (!m) throw new Error('no data');
+    return JSON.parse(m[1]);
+  } catch {
+    return {id, word: id, meaning: '（找不到 words/' + id + '.html）', examples: [], missing: true};
+  }
+}
+
 async function load() {
   const res = await fetch('categories.json', {cache: 'no-store'});
   const data = await res.json();
@@ -42,9 +56,12 @@ async function load() {
   state.modified = new Set();
   const ids = [...new Set(state.categories.flatMap(c => c.items))];
   await Promise.all(ids.map(loadExpression));
+  state.wordsPending = new Set();
+  state.wordsModified = new Set();
   try {
-    const wr = await fetch('words.json', {cache: 'no-store'});
-    state.words = wr.ok ? (await wr.json()).words || [] : [];
+    const wr = await fetch('words-order.json', {cache: 'no-store'});
+    const order = wr.ok ? [...new Set((await wr.json()).words || [])] : [];
+    state.words = await Promise.all(order.map(loadWord));
   } catch { state.words = []; }
   setDirty(false);
   setWordsDirty(false);
@@ -160,10 +177,13 @@ function syllablesHtml(str) {
 }
 
 function wordCardHtml(w) {
-  return `<article class="card word-card${w.hard ? ' hard' : ''}" data-id="${esc(w.id)}" data-search="${esc(wordSearchText(w))}">
+  const pending = state.wordsPending.has(w.id);
+  const title = state.editing || pending || w.missing ? `<span>${esc(w.word)}</span>` : `<a href="words/${encodeURIComponent(w.id)}.html">${esc(w.word)}</a>`;
+  const mark = pending ? ' <small>（未保存）</small>' : state.wordsModified.has(w.id) ? ' <small>（已修改，未保存）</small>' : '';
+  return `<article class="card word-card${w.hard ? ' hard' : ''}${pending ? ' unsaved' : ''}" data-id="${esc(w.id)}" data-search="${esc(wordSearchText(w))}">
 <button type="button" class="edit-btn edit-only" data-act="edit-word" title="编辑这个生词">编辑</button><button type="button" class="del edit-only" data-act="del-word" title="删除这个生词">×</button>
 ${w.hard ? '<div class="hard-badge">重点词 · 反复复习</div>' : ''}
-<div class="card-top"><h3 class="word">${esc(w.word)}</h3>${w.pos ? `<span class="tag" data-tone="通用">${esc(w.pos)}</span>` : ''}</div>
+<div class="card-top"><h3 class="word">${title}${mark}</h3>${w.pos ? `<span class="tag" data-tone="通用">${esc(w.pos)}</span>` : ''}</div>
 ${w.syllables ? `<div class="syll">${syllablesHtml(w.syllables)}</div>` : ''}
 ${w.phonetic ? `<div class="phon"><span class="ipa">${esc(w.phonetic)}</span><button type="button" class="speak" data-speak="${esc(w.word)}" title="朗读">▶ 发音</button></div>` : ''}
 <p class="meaning">${esc(w.meaning).replace(/\n/g, '<br>')}</p>
@@ -350,9 +370,18 @@ async function save() {
       state.modified.forEach(id => { if (referenced.has(id) && !state.pending.has(id)) updated[id] = state.store.get(id); });
       out = await post('/api/save', {catalog: {...state.meta, categories: state.categories}, expressions, updated});
     }
-    if (state.wordsDirty) await post('/api/words', {words: state.words});
+    let wout = {};
+    if (state.wordsDirty) {
+      const ids = new Set(state.words.map(w => w.id));
+      const words = {};
+      state.wordsPending.forEach(id => { if (ids.has(id)) words[id] = state.words.find(w => w.id === id); });
+      const updated = {};
+      state.wordsModified.forEach(id => { if (ids.has(id) && !state.wordsPending.has(id)) updated[id] = state.words.find(w => w.id === id); });
+      wout = await post('/api/words', {order: state.words.map(w => w.id), words, updated});
+    }
     await load();
-    toast('已保存' + (out.trashed?.length ? `（${out.trashed.length} 个不再使用的页面已移到 sections/_deleted/）` : ''));
+    const n = (out.trashed?.length || 0) + (wout.trashed?.length || 0);
+    toast('已保存' + (n ? `（${n} 个不再使用的页面已移到 _deleted/ 目录）` : ''));
   } catch (err) {
     refreshDirtyUI();
     toast('保存失败：' + err.message, true);
@@ -381,6 +410,8 @@ document.addEventListener('click', e => {
     const w = state.words.find(x => x.id === btn.closest('.card').dataset.id);
     if (!w || !confirm(`删除生词 “${w.word}”？`)) return;
     state.words = state.words.filter(x => x !== w);
+    state.wordsPending.delete(w.id);
+    state.wordsModified.delete(w.id);
     setWordsDirty(); render();
   } else if (act === 'del-cat') {
     const cat = state.categories.find(c => c.id === btn.closest('.section').dataset.cat);
@@ -524,8 +555,14 @@ $('wordForm').addEventListener('submit', e => {
     .map(r => ({en: r.querySelector('.ex-en').value.trim(), zh: r.querySelector('.ex-zh').value.trim()}))
     .filter(x => x.en || x.zh);
   const fields = {word, phonetic: $('wPhon').value.trim(), pos: $('wPos').value.trim(), syllables: $('wSyll').value.trim(), meaning, mnemonic: $('wMnemo').value.trim(), note: $('wNote').value.trim(), hard: $('wHard').checked, examples};
-  if (editingWordId) Object.assign(state.words.find(x => x.id === editingWordId), fields);
-  else state.words.unshift({id: makeWordId(word), ...fields, added: todayStr()});
+  if (editingWordId) {
+    Object.assign(state.words.find(x => x.id === editingWordId), fields);
+    if (!state.wordsPending.has(editingWordId)) state.wordsModified.add(editingWordId);
+  } else {
+    const data = {id: makeWordId(word), ...fields, added: todayStr()};
+    state.words.unshift(data);
+    state.wordsPending.add(data.id);
+  }
   wdlg.close();
   $('search').value = '';
   setWordsDirty(); render();

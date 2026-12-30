@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>curse｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">curse</h1><span class="tag" data-tone="通用">n. / v.</span></div>
+<div class="syll"><b class="stress">curse</b></div>
+<div class="phon"><span class="ipa">/kɜːrs/ (英 /kɜːs/)</span><button type="button" class="speak" data-speak="curse" title="朗读">▶ 发音</button></div>
+<p class="meaning">n. 诅咒；咒语；祸根、灾星；咒骂的脏话。<br>v. 诅咒；咒骂；be cursed with sth 指偏偏受……之苦。</p>
+<p class="use"><strong>补充：</strong>反义：bless / blessing（祝福）；curse word（脏话）；be cursed with sth（偏偏摊上……）</p>
+<div class="examples"><div class="example"><div class="en">The witch put a curse on the village.</div><div class="zh">女巫给村子下了诅咒。</div></div><div class="example"><div class="en">He cursed loudly when he dropped the glass.</div><div class="zh">他摔了杯子，大声咒骂起来。</div></div><div class="example"><div class="en">I&#39;m cursed with terrible handwriting.</div><div class="zh">我偏偏写得一手烂字，真倒霉。</div></div></div>
+<div class="added">添加于 2026-11-02</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "curse",
+  "word": "curse",
+  "phonetic": "/kɜːrs/ (英 /kɜːs/)",
+  "pos": "n. / v.",
+  "syllables": "CURSE",
+  "meaning": "n. 诅咒；咒语；祸根、灾星；咒骂的脏话。\nv. 诅咒；咒骂；be cursed with sth 指偏偏受……之苦。",
+  "mnemonic": "",
+  "hard": false,
+  "note": "反义：bless / blessing（祝福）；curse word（脏话）；be cursed with sth（偏偏摊上……）",
+  "examples": [
+    {
+      "en": "The witch put a curse on the village.",
+      "zh": "女巫给村子下了诅咒。"
+    },
+    {
+      "en": "He cursed loudly when he dropped the glass.",
+      "zh": "他摔了杯子，大声咒骂起来。"
+    },
+    {
+      "en": "I'm cursed with terrible handwriting.",
+      "zh": "我偏偏写得一手烂字，真倒霉。"
+    }
+  ],
+  "added": "2026-11-02"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

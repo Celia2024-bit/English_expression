@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>meltdown｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">meltdown</h1><span class="tag" data-tone="通用">n.</span></div>
+<div class="syll"><b class="stress">melt</b>-down</div>
+<div class="phon"><span class="ipa">/ˈmeltdaʊn/</span><button type="button" class="speak" data-speak="meltdown" title="朗读">▶ 发音</button></div>
+<p class="meaning">①（核反应堆）堆芯熔毁。<br>②（比喻）情绪或表现彻底失控、崩溃，也可指系统、市场、局面彻底崩盘。</p>
+<p class="use"><strong>补充：</strong>比喻用法见表达手册：have a meltdown / go into meltdown</p>
+<div class="examples"><div class="example"><div class="en">Engineers worked to prevent a meltdown at the plant.</div><div class="zh">工程师们努力防止电厂发生堆芯熔毁。</div></div><div class="example"><div class="en">She had a meltdown during the exam.</div><div class="zh">她在考试中情绪崩溃了。</div></div></div>
+<div class="added">添加于 2026-11-02</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "meltdown",
+  "word": "meltdown",
+  "phonetic": "/ˈmeltdaʊn/",
+  "pos": "n.",
+  "syllables": "MELT-down",
+  "meaning": "①（核反应堆）堆芯熔毁。\n②（比喻）情绪或表现彻底失控、崩溃，也可指系统、市场、局面彻底崩盘。",
+  "mnemonic": "",
+  "hard": false,
+  "note": "比喻用法见表达手册：have a meltdown / go into meltdown",
+  "examples": [
+    {
+      "en": "Engineers worked to prevent a meltdown at the plant.",
+      "zh": "工程师们努力防止电厂发生堆芯熔毁。"
+    },
+    {
+      "en": "She had a meltdown during the exam.",
+      "zh": "她在考试中情绪崩溃了。"
+    }
+  ],
+  "added": "2026-11-02"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

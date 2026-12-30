@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>latent｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">latent</h1><span class="tag" data-tone="通用">adj.</span></div>
+<div class="syll"><b class="stress">la</b>-tent</div>
+<div class="phon"><span class="ipa">latent /ˈleɪtnt/ · talent /ˈtælənt/ · late /leɪt/</span><button type="button" class="speak" data-speak="latent" title="朗读">▶ 发音</button></div>
+<p class="meaning">潜在的；潜伏的；隐性的（已经存在，但还没有显现或发展出来）。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>① 读音：LA-tent 的第一部分读得像 late /leɪt/，但意思和 late（晚的）无关。<br>② 拼写：talent 和 latent 字母完全相同，只是第 1、3 个字母 t 与 l 对调（t-a-l-e-n-t ↔ l-a-t-e-n-t）。<br>③ 搭配记忆：latent talent ＝ 潜在的才能（天赋还没显露）。<br>④ 结尾是 tent（帐篷）：藏在帐篷里 → 潜伏、隐藏。</p></div>
+<p class="use"><strong>补充：</strong>三个词对比：latent（adj. 潜在的）/ talent（n. 才能、天赋）/ late（adj. adv. 晚的、迟的）；词源：latent 来自拉丁语 latere（隐藏），与 late 无关；常见搭配：latent talent / potential / demand / infection</p>
+<div class="examples"><div class="example"><div class="en">She has a latent talent for music that no one had noticed.</div><div class="zh">她有一种谁都没发现的潜在音乐天赋。</div></div><div class="example"><div class="en">The virus can remain latent in the body for years.</div><div class="zh">这种病毒可以在体内潜伏多年。</div></div><div class="example"><div class="en">There is huge latent demand for this product.</div><div class="zh">这款产品有巨大的潜在需求。</div></div></div>
+<div class="added">添加于 2026-11-03</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "latent",
+  "word": "latent",
+  "phonetic": "latent /ˈleɪtnt/ · talent /ˈtælənt/ · late /leɪt/",
+  "pos": "adj.",
+  "syllables": "LA-tent",
+  "meaning": "潜在的；潜伏的；隐性的（已经存在，但还没有显现或发展出来）。",
+  "mnemonic": "① 读音：LA-tent 的第一部分读得像 late /leɪt/，但意思和 late（晚的）无关。\n② 拼写：talent 和 latent 字母完全相同，只是第 1、3 个字母 t 与 l 对调（t-a-l-e-n-t ↔ l-a-t-e-n-t）。\n③ 搭配记忆：latent talent ＝ 潜在的才能（天赋还没显露）。\n④ 结尾是 tent（帐篷）：藏在帐篷里 → 潜伏、隐藏。",
+  "hard": false,
+  "note": "三个词对比：latent（adj. 潜在的）/ talent（n. 才能、天赋）/ late（adj. adv. 晚的、迟的）；词源：latent 来自拉丁语 latere（隐藏），与 late 无关；常见搭配：latent talent / potential / demand / infection",
+  "examples": [
+    {
+      "en": "She has a latent talent for music that no one had noticed.",
+      "zh": "她有一种谁都没发现的潜在音乐天赋。"
+    },
+    {
+      "en": "The virus can remain latent in the body for years.",
+      "zh": "这种病毒可以在体内潜伏多年。"
+    },
+    {
+      "en": "There is huge latent demand for this product.",
+      "zh": "这款产品有巨大的潜在需求。"
+    }
+  ],
+  "added": "2026-11-03"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

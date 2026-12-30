@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>errand｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">errand</h1><span class="tag" data-tone="通用">n.</span></div>
+<div class="syll"><b class="stress">er</b>-rand</div>
+<div class="phon"><span class="ipa">/ˈerənd/</span><button type="button" class="speak" data-speak="errand" title="朗读">▶ 发音</button></div>
+<p class="meaning">差事；跑腿办的小事（出门办一件具体的事）。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>易混 errant：errand 结尾 -nd 是名词（差事），errant 结尾 -nt 是形容词（走偏的）。<br>读音只差最后一个 d / t。</p></div>
+<p class="use"><strong>补充：</strong>run an errand / run errands（跑腿办事）；on an errand（出去办事）；errand boy（跑腿的）；易混：errant</p>
+<div class="examples"><div class="example"><div class="en">I have a few errands to run this afternoon.</div><div class="zh">我今天下午有几件事要出去办。</div></div><div class="example"><div class="en">She sent him on an errand to the post office.</div><div class="zh">她差他去邮局跑一趟。</div></div></div>
+<div class="added">添加于 2026-11-02</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "errand",
+  "word": "errand",
+  "phonetic": "/ˈerənd/",
+  "pos": "n.",
+  "syllables": "ER-rand",
+  "meaning": "差事；跑腿办的小事（出门办一件具体的事）。",
+  "mnemonic": "易混 errant：errand 结尾 -nd 是名词（差事），errant 结尾 -nt 是形容词（走偏的）。\n读音只差最后一个 d / t。",
+  "hard": false,
+  "note": "run an errand / run errands（跑腿办事）；on an errand（出去办事）；errand boy（跑腿的）；易混：errant",
+  "examples": [
+    {
+      "en": "I have a few errands to run this afternoon.",
+      "zh": "我今天下午有几件事要出去办。"
+    },
+    {
+      "en": "She sent him on an errand to the post office.",
+      "zh": "她差他去邮局跑一趟。"
+    }
+  ],
+  "added": "2026-11-02"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

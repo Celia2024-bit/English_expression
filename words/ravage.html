@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ravage｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">ravage</h1><span class="tag" data-tone="通用">v. / n.</span></div>
+<div class="syll"><b class="stress">rav</b>-age</div>
+<div class="phon"><span class="ipa">/ˈrævɪdʒ/</span><button type="button" class="speak" data-speak="ravage" title="朗读">▶ 发音</button></div>
+<p class="meaning">严重破坏；蹂躏；摧残。名词 ravages 常用复数，指破坏所造成的严重后果。</p>
+<p class="use"><strong>补充：</strong>常见搭配：the ravages of time / war / disease（岁月、战争、疾病的摧残）；ravaged by war（饱受战争摧残）</p>
+<div class="examples"><div class="example"><div class="en">The wildfires ravaged thousands of hectares of forest.</div><div class="zh">山火摧毁了数千公顷的森林。</div></div><div class="example"><div class="en">The old castle has survived the ravages of time.</div><div class="zh">这座古堡熬过了岁月的侵蚀。</div></div></div>
+<div class="added">添加于 2026-10-30</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "ravage",
+  "word": "ravage",
+  "phonetic": "/ˈrævɪdʒ/",
+  "pos": "v. / n.",
+  "syllables": "RAV-age",
+  "meaning": "严重破坏；蹂躏；摧残。名词 ravages 常用复数，指破坏所造成的严重后果。",
+  "mnemonic": "",
+  "hard": false,
+  "note": "常见搭配：the ravages of time / war / disease（岁月、战争、疾病的摧残）；ravaged by war（饱受战争摧残）",
+  "examples": [
+    {
+      "en": "The wildfires ravaged thousands of hectares of forest.",
+      "zh": "山火摧毁了数千公顷的森林。"
+    },
+    {
+      "en": "The old castle has survived the ravages of time.",
+      "zh": "这座古堡熬过了岁月的侵蚀。"
+    }
+  ],
+  "added": "2026-10-30"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

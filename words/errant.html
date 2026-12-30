@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>errant｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">errant</h1><span class="tag" data-tone="通用">adj.</span></div>
+<div class="syll"><b class="stress">er</b>-rant</div>
+<div class="phon"><span class="ipa">/ˈerənt/</span><button type="button" class="speak" data-speak="errant" title="朗读">▶ 发音</button></div>
+<p class="meaning">偏离正轨的；走错路的；行为失当的（书面、较正式；指“走偏了”，不是一般的“错误的 wrong”）。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>err- 来自拉丁语 errare（游荡、走错），和 error（错误）同源；-ant 是形容词词尾。<br>对比 errand（n. 差事）：结尾 d＝名词，t＝形容词。</p></div>
+<p class="use"><strong>补充：</strong>常见搭配：errant shot / ball（偏离目标的一击/球）；errant husband / employee（行为不端的丈夫/员工）；knight-errant（游侠骑士）；易混：errand</p>
+<div class="examples"><div class="example"><div class="en">An errant shot hit the window.</div><div class="zh">一记偏离目标的射门击中了窗户。</div></div><div class="example"><div class="en">The company will discipline errant employees.</div><div class="zh">公司会处分行为失当的员工。</div></div></div>
+<div class="added">添加于 2026-11-02</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "errant",
+  "word": "errant",
+  "phonetic": "/ˈerənt/",
+  "pos": "adj.",
+  "syllables": "ER-rant",
+  "meaning": "偏离正轨的；走错路的；行为失当的（书面、较正式；指“走偏了”，不是一般的“错误的 wrong”）。",
+  "mnemonic": "err- 来自拉丁语 errare（游荡、走错），和 error（错误）同源；-ant 是形容词词尾。\n对比 errand（n. 差事）：结尾 d＝名词，t＝形容词。",
+  "hard": false,
+  "note": "常见搭配：errant shot / ball（偏离目标的一击/球）；errant husband / employee（行为不端的丈夫/员工）；knight-errant（游侠骑士）；易混：errand",
+  "examples": [
+    {
+      "en": "An errant shot hit the window.",
+      "zh": "一记偏离目标的射门击中了窗户。"
+    },
+    {
+      "en": "The company will discipline errant employees.",
+      "zh": "公司会处分行为失当的员工。"
+    }
+  ],
+  "added": "2026-11-02"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

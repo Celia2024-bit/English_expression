@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>high-end luxury｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">high-end luxury</h1><span class="tag" data-tone="通用">adj. + n.</span></div>
+<div class="phon"><span class="ipa">/ˌhaɪ ˈend ˈlʌkʃəri/</span><button type="button" class="speak" data-speak="high-end luxury" title="朗读">▶ 发音</button></div>
+<p class="meaning">高端奢侈品；高端奢华的。high-end 指档次高，luxury 指奢侈品或奢华享受。</p>
+<p class="use"><strong>补充：</strong>high-end（反义 low-end）；luxury 作形容词：luxury goods / hotel / brand；a luxury（可数）＝非必需的享受，如 Time is a luxury.</p>
+<div class="examples"><div class="example"><div class="en">She only buys high-end luxury brands.</div><div class="zh">她只买高端奢侈品牌。</div></div><div class="example"><div class="en">The hotel offers a high-end luxury experience.</div><div class="zh">这家酒店提供高端奢华的体验。</div></div><div class="example"><div class="en">Time is a luxury I can&#39;t afford right now.</div><div class="zh">时间是我现在负担不起的奢侈品。</div></div></div>
+<div class="added">添加于 2026-11-02</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "high-end-luxury",
+  "word": "high-end luxury",
+  "phonetic": "/ˌhaɪ ˈend ˈlʌkʃəri/",
+  "pos": "adj. + n.",
+  "syllables": "",
+  "meaning": "高端奢侈品；高端奢华的。high-end 指档次高，luxury 指奢侈品或奢华享受。",
+  "mnemonic": "",
+  "hard": false,
+  "note": "high-end（反义 low-end）；luxury 作形容词：luxury goods / hotel / brand；a luxury（可数）＝非必需的享受，如 Time is a luxury.",
+  "examples": [
+    {
+      "en": "She only buys high-end luxury brands.",
+      "zh": "她只买高端奢侈品牌。"
+    },
+    {
+      "en": "The hotel offers a high-end luxury experience.",
+      "zh": "这家酒店提供高端奢华的体验。"
+    },
+    {
+      "en": "Time is a luxury I can't afford right now.",
+      "zh": "时间是我现在负担不起的奢侈品。"
+    }
+  ],
+  "added": "2026-11-02"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>advent｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">advent</h1><span class="tag" data-tone="通用">n. (正式)</span></div>
+<div class="syll"><b class="stress">ad</b>-vent</div>
+<div class="phon"><span class="ipa">/ˈædvent/</span><button type="button" class="speak" data-speak="advent" title="朗读">▶ 发音</button></div>
+<p class="meaning">（重要事物、时代的）出现；到来。常用 the advent of + 事物。首字母大写的 Advent 指基督教的“降临节”。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>advent：ad-（朝向）＋ vent（来）＝ 朝这边来 → 到来、出现。<br>易混 invent（v. 发明）：in-（在上面）＋ vent（来）＝ 碰上、找到 → 发明。<br>词根 vent 都是“来”（拉丁语 venire），区别只在前缀 ad- / in-。</p></div>
+<p class="use"><strong>补充：</strong>the advent of sth（……的出现）；advent（n. 到来）vs invent（v. 发明，/ɪnˈvent/）——一个字母之差，例：Who invented the telephone?（电话是谁发明的？）</p>
+<div class="examples"><div class="example"><div class="en">Since the advent of smartphones, the way we read has changed.</div><div class="zh">自从智能手机出现，我们的阅读方式就变了。</div></div><div class="example"><div class="en">The advent of AI has changed how we write code.</div><div class="zh">AI 的出现改变了我们写代码的方式。</div></div></div>
+<div class="added">添加于 2026-11-02</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "advent",
+  "word": "advent",
+  "phonetic": "/ˈædvent/",
+  "pos": "n. (正式)",
+  "syllables": "AD-vent",
+  "meaning": "（重要事物、时代的）出现；到来。常用 the advent of + 事物。首字母大写的 Advent 指基督教的“降临节”。",
+  "mnemonic": "advent：ad-（朝向）＋ vent（来）＝ 朝这边来 → 到来、出现。\n易混 invent（v. 发明）：in-（在上面）＋ vent（来）＝ 碰上、找到 → 发明。\n词根 vent 都是“来”（拉丁语 venire），区别只在前缀 ad- / in-。",
+  "hard": false,
+  "note": "the advent of sth（……的出现）；advent（n. 到来）vs invent（v. 发明，/ɪnˈvent/）——一个字母之差，例：Who invented the telephone?（电话是谁发明的？）",
+  "examples": [
+    {
+      "en": "Since the advent of smartphones, the way we read has changed.",
+      "zh": "自从智能手机出现，我们的阅读方式就变了。"
+    },
+    {
+      "en": "The advent of AI has changed how we write code.",
+      "zh": "AI 的出现改变了我们写代码的方式。"
+    }
+  ],
+  "added": "2026-11-02"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>
