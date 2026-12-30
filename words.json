@@ -561,6 +561,157 @@
       ],
       "added": "2026-10-30",
       "syllables": "MIT-i-gate"
+    },
+    {
+      "id": "guy-dude-bloke-fellow",
+      "word": "guy / dude / bloke / fellow",
+      "phonetic": "/ɡaɪ/ · /duːd/ · /bloʊk/（英 /bləʊk/）· /ˈfeloʊ/（英 /ˈfeləʊ/）",
+      "pos": "n.",
+      "meaning": "都表示“家伙；男人”，区别在语气和地域：\nguy：最通用、最常用的日常口语（英美都用）。复数 guys 还可泛指“大伙儿”，不分性别。\ndude：偏美式口语，随意、有点酷，像“哥们儿”；也常当称呼或感叹（Dude, ...）。\nbloke：英式口语（英国、澳洲），指普通男人，语气友好、接地气。\nfellow：正式、老派（略带书面或复古色彩），指“男士；同伴”。",
+      "mnemonic": "语气由随意到正式：dude（美）/ bloke（英）→ guy（通用）→ fellow（正式、老派）。\nfellow 更常见的现代用法是形容词，表示“同……的”：fellow students / citizens / passengers（同学 / 同胞 / 同乘的乘客）。",
+      "note": "a nice / decent guy；a good bloke（好人）；an old fellow（老先生）；fellow 还可指“（学术团体的）研究员、会员”（a research fellow）；you guys（你们大伙儿）",
+      "examples": [
+        {
+          "en": "He's a really nice guy.",
+          "zh": "他人真的很好。"
+        },
+        {
+          "en": "Dude, you won't believe what just happened!",
+          "zh": "哥们儿，你绝对想不到刚才发生了什么！"
+        },
+        {
+          "en": "He's a decent bloke once you get to know him.",
+          "zh": "熟了以后，他其实是个不错的家伙。（英式）"
+        },
+        {
+          "en": "The old fellow next door is very kind.",
+          "zh": "隔壁那位老先生人很好。（老派）"
+        }
+      ],
+      "added": "2026-11-04"
+    },
+    {
+      "id": "deteriorate",
+      "word": "deteriorate",
+      "phonetic": "/dɪˈtɪriəreɪt/（英 /dɪˈtɪəriəreɪt/）",
+      "pos": "v.",
+      "syllables": "de-TIR-i-o-rate",
+      "meaning": "恶化；变坏；衰退（逐渐变得更差）。可以看作 get worse 的正式、书面说法。名词 deterioration：恶化、退化。",
+      "mnemonic": "来自拉丁语 deterior（更差的）→ 变得更差。\n正式程度：get worse（口语、通用）→ worsen（较正式）→ deteriorate（正式，强调一步步变糟）。",
+      "note": "常见主语：health / weather / situation / relationship / quality；常见搭配：deteriorate rapidly / sharply / further；a deteriorating situation；反义：improve",
+      "examples": [
+        {
+          "en": "His health has deteriorated rapidly in recent months.",
+          "zh": "他的健康状况近几个月急剧恶化。"
+        },
+        {
+          "en": "The weather is expected to deteriorate overnight.",
+          "zh": "预计夜间天气会转坏。"
+        },
+        {
+          "en": "Relations between the two countries have deteriorated.",
+          "zh": "两国关系已经恶化。"
+        }
+      ],
+      "added": "2026-11-04"
+    },
+    {
+      "id": "blackmail",
+      "word": "blackmail",
+      "phonetic": "/ˈblækmeɪl/",
+      "pos": "n. / v.",
+      "syllables": "BLACK-mail",
+      "meaning": "敲诈；勒索（用揭露秘密、威胁等手段，逼人交钱或做事）。可作动词：blackmail sb (into doing sth)。这里的 mail 和“邮件”无关。",
+      "mnemonic": "词源：mail 在古苏格兰语里是“租金；贡金”（源自古北欧语 mál）。\nwhitemail：用银币正常交付的租金，即“正常的钱”。\nblackmail：用牲畜、粮食等实物支付，或付给边境劫匪换取“保护”的钱，即被勒索的钱 → 后来专指敲诈勒索。\n（邮件的 mail 来自古法语 male“袋子”，是另一个词。）",
+      "note": "blackmailer（敲诈者）；be blackmailed into doing sth（被胁迫去做某事）；emotional blackmail（情感绑架）；近义：extort（强取）",
+      "examples": [
+        {
+          "en": "He tried to blackmail her with the photos.",
+          "zh": "他想用这些照片勒索她。"
+        },
+        {
+          "en": "They were blackmailed into silence.",
+          "zh": "他们被胁迫保持沉默。"
+        },
+        {
+          "en": "That's emotional blackmail!",
+          "zh": "这是情感绑架！"
+        }
+      ],
+      "added": "2026-11-04"
+    },
+    {
+      "id": "scheme",
+      "word": "scheme",
+      "phonetic": "/skiːm/",
+      "pos": "n. / v.",
+      "syllables": "SCHEME",
+      "meaning": "① 计划；方案（中性，尤其英式，如 pension scheme 养老金计划）。\n② 阴谋；诡计（贬义）。动词 scheme：密谋，耍手段。\n“诡计多端”的说法是形容词 scheming（爱耍心机的、诡计多端的，贬义）。",
+      "mnemonic": "ch 读 /k/（和 school、echo 一样）：/skiːm/。\n好坏看上下文：a pension scheme 是中性的“方案”；a scheme to cheat sb 或 scheming 就是“耍心机”。",
+      "note": "a get-rich-quick scheme（一夜暴富的骗局）；a pyramid scheme（传销骗局）；a colour scheme（配色方案）；scheme against sb（密谋陷害）；scheme to do sth",
+      "examples": [
+        {
+          "en": "The company launched a new pension scheme.",
+          "zh": "公司推出了新的养老金计划。"
+        },
+        {
+          "en": "It sounded like a get-rich-quick scheme.",
+          "zh": "这听起来像是个一夜暴富的骗局。"
+        },
+        {
+          "en": "He is a scheming manager who plays people against each other.",
+          "zh": "他是个诡计多端的经理，总爱挑拨离间。"
+        }
+      ],
+      "added": "2026-11-04"
+    },
+    {
+      "id": "agency",
+      "word": "agency / agent",
+      "phonetic": "/ˈeɪdʒənsi/ · /ˈeɪdʒənt/",
+      "pos": "n.",
+      "meaning": "agency：自主权；能动性（自己做选择、采取行动并影响结果的能力）。\nagent：有自主行动能力的“行动主体”（在这个意义上不是“代理人”，而是自己做决定、采取行动的人）。\nagency 另有常见义“机构；代理机构”：a travel agency（旅行社）。",
+      "mnemonic": "词根 ag- / act-（做、行动）：agent ＝ 做事的人，agency ＝ 做事的能力。\nhave agency over your life ＝ 能自己掌控自己的人生。",
+      "note": "搭配：have / take / lack agency；give sb agency；a sense of agency（掌控感）；human agency（人的能动性）；a moral agent（道德主体）；an AI agent（能自主行动的智能体）；作“机构”：a government / advertising agency",
+      "examples": [
+        {
+          "en": "Children need to feel they have agency over their own lives.",
+          "zh": "孩子需要觉得自己能掌控自己的生活。"
+        },
+        {
+          "en": "The new policy gives patients more agency in their treatment.",
+          "zh": "新政策让患者在治疗中有更多自主权。"
+        },
+        {
+          "en": "Characters with no agency just let things happen to them.",
+          "zh": "没有能动性的角色只会任由事情发生在自己身上。"
+        }
+      ],
+      "added": "2026-11-04"
+    },
+    {
+      "id": "catch",
+      "word": "a catch",
+      "phonetic": "/kætʃ/",
+      "pos": "n.",
+      "meaning": "值得追求的人；抢手的对象（尤指理想的恋爱或结婚对象：条件好、有魅力）。常说 a good catch / a real catch。\n另一个常见义：“隐藏的陷阱；附带的麻烦”（What’s the catch?）。",
+      "mnemonic": "联想钓鱼：钓到一条大鱼 → 抓到了个宝贝，所以 a catch ＝ 值得抓住的人。",
+      "note": "常见搭配：a good / great / real catch；a catch for sb；What’s the catch?（有什么陷阱？）",
+      "examples": [
+        {
+          "en": "He's a real catch — smart, kind and funny.",
+          "zh": "他真是个难得的好对象——聪明、善良又幽默。"
+        },
+        {
+          "en": "You'd be lucky to land a catch like her.",
+          "zh": "能追到她这样的人是你的福气。"
+        },
+        {
+          "en": "It sounds too good to be true. What's the catch?",
+          "zh": "听起来好得不像真的，有什么陷阱？"
+        }
+      ],
+      "added": "2026-11-04"
     }
   ]
 }
