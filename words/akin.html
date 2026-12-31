@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>akin｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">akin</h1><span class="tag" data-tone="通用">adj.</span></div>
+<div class="syll">a-<b class="stress">kin</b></div>
+<div class="phon"><span class="ipa">/əˈkɪn/</span><button type="button" class="speak" data-speak="akin" title="朗读">▶ 发音</button></div>
+<p class="meaning">① （to）类似的；相近的；同类的：a feeling akin to jealousy（近乎嫉妒的感觉）。<br>② （书面）有血缘关系的；同宗的。<br>用法：be akin to sth / sb，不能直接放在名词前，一般作表语。<br>近义：similar to / comparable to / close to；akin 更书面、更文雅。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>拆词：a-（属于）+ kin（亲属、亲戚）→ 像亲戚一样 → 相近、类似。同源词 kinship（亲缘关系）、next of kin（近亲）。</p></div>
+<p class="use"><strong>补充：</strong>搭配：akin to sth；something akin to…（类似于…的东西）；feel akin to sb（觉得和某人志趣相投）；对比：similar（中性、最常用）；alike（作表语，彼此相似）；kin（n. 亲属，集合名词）</p>
+<div class="examples"><div class="example"><div class="en">What he felt was akin to fear.</div><div class="zh">他的感觉近乎恐惧。</div></div><div class="example"><div class="en">Her job is akin to being a detective.</div><div class="zh">她的工作有点像当侦探。</div></div><div class="example"><div class="en">Spanish is closely akin to Portuguese.</div><div class="zh">西班牙语和葡萄牙语很接近。</div></div><div class="example"><div class="en">The movie has a feel akin to a fairy tale.</div><div class="zh">这部电影有种近似童话的感觉。</div></div></div>
+<div class="added">添加于 2026-12-21</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "akin",
+  "word": "akin",
+  "phonetic": "/əˈkɪn/",
+  "pos": "adj.",
+  "syllables": "a-KIN",
+  "meaning": "① （to）类似的；相近的；同类的：a feeling akin to jealousy（近乎嫉妒的感觉）。\n② （书面）有血缘关系的；同宗的。\n用法：be akin to sth / sb，不能直接放在名词前，一般作表语。\n近义：similar to / comparable to / close to；akin 更书面、更文雅。",
+  "mnemonic": "拆词：a-（属于）+ kin（亲属、亲戚）→ 像亲戚一样 → 相近、类似。同源词 kinship（亲缘关系）、next of kin（近亲）。",
+  "hard": false,
+  "note": "搭配：akin to sth；something akin to…（类似于…的东西）；feel akin to sb（觉得和某人志趣相投）；对比：similar（中性、最常用）；alike（作表语，彼此相似）；kin（n. 亲属，集合名词）",
+  "examples": [
+    {
+      "en": "What he felt was akin to fear.",
+      "zh": "他的感觉近乎恐惧。"
+    },
+    {
+      "en": "Her job is akin to being a detective.",
+      "zh": "她的工作有点像当侦探。"
+    },
+    {
+      "en": "Spanish is closely akin to Portuguese.",
+      "zh": "西班牙语和葡萄牙语很接近。"
+    },
+    {
+      "en": "The movie has a feel akin to a fairy tale.",
+      "zh": "这部电影有种近似童话的感觉。"
+    }
+  ],
+  "added": "2026-12-21"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>metropolitan｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">metropolitan</h1><span class="tag" data-tone="通用">adj.</span></div>
+<div class="syll">met-ro-<b class="stress">pol</b>-i-tan</div>
+<div class="phon"><span class="ipa">/ˌmetrəˈpɑːlɪtən/</span><button type="button" class="speak" data-speak="metropolitan" title="朗读">▶ 发音</button></div>
+<p class="meaning">① （adj.）大都市的；大城市的；都会区的：the metropolitan area（都会区）/ metropolitan life。<br>② （n.）大都市居民。<br>③ （宗教）大主教的（Metropolitan）。<br>注意：metropolitan 指“大都市（及其周边）的”，不一定是“超大”。真正的“超大城市”常说 megacity（人口通常超过一千万）或 megalopolis（城市连绵带）。<br>对比：metropolis（n. 大都市，指城市本身）；cosmopolitan（国际化的、多元的）；urban（城市的，泛指）；rural（乡村的）。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>词根：metro-（母）+ polis（城邦、城市）→ “母城”，即主城、首府 → 大都市。同源词：metropolis（大都市）、cosmopolitan（cosmo 世界 + polis → 世界公民的）、police（polis 城邦）。</p></div>
+<p class="use"><strong>补充：</strong>搭配：a metropolitan area / region / population；Greater Metropolitan Area（大都会区）；the metropolitan police（大都会警察，如伦敦大都会警察厅）；the Metropolitan Museum of Art（纽约大都会艺术博物馆）；缩写口语 metro（地铁；都市的）</p>
+<div class="examples"><div class="example"><div class="en">More than ten million people live in the metropolitan area.</div><div class="zh">一千多万人生活在这个都会区。</div></div><div class="example"><div class="en">She grew up in a busy metropolitan city.</div><div class="zh">她在一座繁忙的大都市长大。</div></div><div class="example"><div class="en">Tokyo is the largest metropolitan area in the world.</div><div class="zh">东京是世界上最大的都会区。</div></div><div class="example"><div class="en">Tokyo is a vast metropolis, often called a megacity.</div><div class="zh">东京是一座庞大的大都市，常被称为超大城市。</div></div></div>
+<div class="added">添加于 2026-12-21</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "metropolitan",
+  "word": "metropolitan",
+  "phonetic": "/ˌmetrəˈpɑːlɪtən/",
+  "pos": "adj.",
+  "syllables": "met-ro-POL-i-tan",
+  "meaning": "① （adj.）大都市的；大城市的；都会区的：the metropolitan area（都会区）/ metropolitan life。\n② （n.）大都市居民。\n③ （宗教）大主教的（Metropolitan）。\n注意：metropolitan 指“大都市（及其周边）的”，不一定是“超大”。真正的“超大城市”常说 megacity（人口通常超过一千万）或 megalopolis（城市连绵带）。\n对比：metropolis（n. 大都市，指城市本身）；cosmopolitan（国际化的、多元的）；urban（城市的，泛指）；rural（乡村的）。",
+  "mnemonic": "词根：metro-（母）+ polis（城邦、城市）→ “母城”，即主城、首府 → 大都市。同源词：metropolis（大都市）、cosmopolitan（cosmo 世界 + polis → 世界公民的）、police（polis 城邦）。",
+  "hard": false,
+  "note": "搭配：a metropolitan area / region / population；Greater Metropolitan Area（大都会区）；the metropolitan police（大都会警察，如伦敦大都会警察厅）；the Metropolitan Museum of Art（纽约大都会艺术博物馆）；缩写口语 metro（地铁；都市的）",
+  "examples": [
+    {
+      "en": "More than ten million people live in the metropolitan area.",
+      "zh": "一千多万人生活在这个都会区。"
+    },
+    {
+      "en": "She grew up in a busy metropolitan city.",
+      "zh": "她在一座繁忙的大都市长大。"
+    },
+    {
+      "en": "Tokyo is the largest metropolitan area in the world.",
+      "zh": "东京是世界上最大的都会区。"
+    },
+    {
+      "en": "Tokyo is a vast metropolis, often called a megacity.",
+      "zh": "东京是一座庞大的大都市，常被称为超大城市。"
+    }
+  ],
+  "added": "2026-12-21"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

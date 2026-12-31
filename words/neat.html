@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>neat｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">neat</h1><span class="tag" data-tone="通用">adj.</span></div>
+<div class="syll"><b class="stress">neat</b></div>
+<div class="phon"><span class="ipa">/niːt/</span><button type="button" class="speak" data-speak="neat" title="朗读">▶ 发音</button></div>
+<p class="meaning">① （口语，美式）很棒的；很酷的；挺有意思的：That&#39;s so neat! / a neat idea。<br>② 整洁的；整齐的：a neat desk / neat handwriting。<br>③ 巧妙的；利落的：a neat solution / a neat trick。<br>④ （酒）纯的，不加冰或水的：neat whisky（英式，美式多说 straight）。<br>近义（口语“很棒”）：cool、awesome、nifty；neat 语气更温和、略带天真或老派，美式更常见。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>画面：东西摆得整整齐齐、干净利落 → 让人眼前一亮 → 引申为“很棒、挺酷”。</p></div>
+<p class="use"><strong>补充：</strong>搭配：pretty neat（挺酷的）；neat and tidy（整洁有序）；a neat freak（有洁癖的人）；neatly（adv. 整齐地；巧妙地）；neatness（n. 整洁）；注意：口语的“很棒”义偏美式，英式更常用 brilliant、lovely</p>
+<div class="examples"><div class="example"><div class="en">Wow, that&#39;s a really neat trick!</div><div class="zh">哇，这招真漂亮！</div></div><div class="example"><div class="en">I found a neat little café near my office.</div><div class="zh">我在公司附近发现了一家很棒的小咖啡馆。</div></div><div class="example"><div class="en">Her desk is always neat and tidy.</div><div class="zh">她的桌子总是整整齐齐的。</div></div><div class="example"><div class="en">He came up with a neat solution to the problem.</div><div class="zh">他想出了一个巧妙的办法来解决这个问题。</div></div><div class="example"><div class="en">I&#39;ll have a whisky, neat, please.</div><div class="zh">请给我一杯纯威士忌，不加冰。</div></div></div>
+<div class="added">添加于 2026-12-02</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "neat",
+  "word": "neat",
+  "phonetic": "/niːt/",
+  "pos": "adj.",
+  "syllables": "NEAT",
+  "meaning": "① （口语，美式）很棒的；很酷的；挺有意思的：That's so neat! / a neat idea。\n② 整洁的；整齐的：a neat desk / neat handwriting。\n③ 巧妙的；利落的：a neat solution / a neat trick。\n④ （酒）纯的，不加冰或水的：neat whisky（英式，美式多说 straight）。\n近义（口语“很棒”）：cool、awesome、nifty；neat 语气更温和、略带天真或老派，美式更常见。",
+  "mnemonic": "画面：东西摆得整整齐齐、干净利落 → 让人眼前一亮 → 引申为“很棒、挺酷”。",
+  "hard": false,
+  "note": "搭配：pretty neat（挺酷的）；neat and tidy（整洁有序）；a neat freak（有洁癖的人）；neatly（adv. 整齐地；巧妙地）；neatness（n. 整洁）；注意：口语的“很棒”义偏美式，英式更常用 brilliant、lovely",
+  "examples": [
+    {
+      "en": "Wow, that's a really neat trick!",
+      "zh": "哇，这招真漂亮！"
+    },
+    {
+      "en": "I found a neat little café near my office.",
+      "zh": "我在公司附近发现了一家很棒的小咖啡馆。"
+    },
+    {
+      "en": "Her desk is always neat and tidy.",
+      "zh": "她的桌子总是整整齐齐的。"
+    },
+    {
+      "en": "He came up with a neat solution to the problem.",
+      "zh": "他想出了一个巧妙的办法来解决这个问题。"
+    },
+    {
+      "en": "I'll have a whisky, neat, please.",
+      "zh": "请给我一杯纯威士忌，不加冰。"
+    }
+  ],
+  "added": "2026-12-02"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>
