@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>drag｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">drag</h1><span class="tag" data-tone="通用">v. / n.</span></div>
+<div class="syll"><b class="stress">drag</b></div>
+<div class="phon"><span class="ipa">/dræɡ/</span><button type="button" class="speak" data-speak="drag" title="朗读">▶ 发音</button></div>
+<p class="meaning">动词：拖；拉；拖着走（费力地沿着地面拉动）；硬拉（某人去某处）；拖延（drag on ＝ 拖拖拉拉没完没了）。<br>名词（口语）：令人厌烦的事；扫兴的人或事；麻烦又无聊的事。What a drag! ＝ 真烦人 / 真扫兴。<br>注意：这个“麻烦”偏“无聊、烦闷、扫兴”，不是 trouble 那种“出了麻烦事”。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>画面：脚在地上拖着走 → 拖沓、没劲 → 令人厌烦的事。<br>变形：dragged /dræɡd/（g 要双写），dragging。</p></div>
+<p class="use"><strong>补充：</strong>常见搭配：drag sth across / along / into；drag sb to sth（硬拉某人去）；drag on（拖拖拉拉）；drag your feet（拖拖拉拉不愿做）；drag and drop（拖放）；a drag on sth（拖累）；It’s such a drag.</p>
+<div class="examples"><div class="example"><div class="en">He dragged the heavy bag up the stairs.</div><div class="zh">他把沉重的包一路拖上楼。</div></div><div class="example"><div class="en">Do I really have to go? What a drag!</div><div class="zh">我真的非去不可吗？真烦人！</div></div><div class="example"><div class="en">The meeting dragged on for three hours.</div><div class="zh">会议拖了整整三个小时。</div></div><div class="example"><div class="en">My friend dragged me to a boring party last night.</div><div class="zh">昨晚朋友硬拉我去了一个无聊的聚会。</div></div></div>
+<div class="added">添加于 2026-11-07</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "drag",
+  "word": "drag",
+  "phonetic": "/dræɡ/",
+  "pos": "v. / n.",
+  "syllables": "DRAG",
+  "meaning": "动词：拖；拉；拖着走（费力地沿着地面拉动）；硬拉（某人去某处）；拖延（drag on ＝ 拖拖拉拉没完没了）。\n名词（口语）：令人厌烦的事；扫兴的人或事；麻烦又无聊的事。What a drag! ＝ 真烦人 / 真扫兴。\n注意：这个“麻烦”偏“无聊、烦闷、扫兴”，不是 trouble 那种“出了麻烦事”。",
+  "mnemonic": "画面：脚在地上拖着走 → 拖沓、没劲 → 令人厌烦的事。\n变形：dragged /dræɡd/（g 要双写），dragging。",
+  "hard": false,
+  "note": "常见搭配：drag sth across / along / into；drag sb to sth（硬拉某人去）；drag on（拖拖拉拉）；drag your feet（拖拖拉拉不愿做）；drag and drop（拖放）；a drag on sth（拖累）；It’s such a drag.",
+  "examples": [
+    {
+      "en": "He dragged the heavy bag up the stairs.",
+      "zh": "他把沉重的包一路拖上楼。"
+    },
+    {
+      "en": "Do I really have to go? What a drag!",
+      "zh": "我真的非去不可吗？真烦人！"
+    },
+    {
+      "en": "The meeting dragged on for three hours.",
+      "zh": "会议拖了整整三个小时。"
+    },
+    {
+      "en": "My friend dragged me to a boring party last night.",
+      "zh": "昨晚朋友硬拉我去了一个无聊的聚会。"
+    }
+  ],
+  "added": "2026-11-07"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

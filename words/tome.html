@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tome｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">tome</h1><span class="tag" data-tone="通用">n.</span></div>
+<div class="syll"><b class="stress">tome</b></div>
+<div class="phon"><span class="ipa">/toʊm/（英 /təʊm/）</span><button type="button" class="speak" data-speak="tome" title="朗读">▶ 发音</button></div>
+<p class="meaning">大部头；（厚重的）大书、巨著。多指又厚又重、内容严肃的书（学术、历史、法律、宗教类），常带一点调侃：a heavy / weighty tome。<br>注意：tome 强调“又大又厚”，不等于“杰作”。表示“杰作、代表作”应说 masterpiece / magnum opus。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>读音：tome /toʊm/ 与 home、dome 押韵。<br>拼写陷阱：tomb（坟墓）读 /tuːm/，tome 读 /toʊm/，别混。<br>词源：希腊语 tomos（切下的一段、一卷）。</p></div>
+<p class="use"><strong>补充：</strong>常见搭配：a hefty / massive / weighty tome；a dusty tome（积灰的旧书）；a leather-bound tome。tome 本身已含“大”的意思，所以 big tome 有点重复，但很常见</p>
+<div class="examples"><div class="example"><div class="en">He spent years writing a 900-page tome on the Roman Empire.</div><div class="zh">他花了多年写成一部九百页的罗马帝国大部头著作。</div></div><div class="example"><div class="en">She dropped a heavy tome on the desk.</div><div class="zh">她把一本厚重的大书扔在了桌上。</div></div><div class="example"><div class="en">I have no time to read such a big tome.</div><div class="zh">我没时间读这么厚的大部头。</div></div></div>
+<div class="added">添加于 2026-11-07</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "tome",
+  "word": "tome",
+  "phonetic": "/toʊm/（英 /təʊm/）",
+  "pos": "n.",
+  "syllables": "TOME",
+  "meaning": "大部头；（厚重的）大书、巨著。多指又厚又重、内容严肃的书（学术、历史、法律、宗教类），常带一点调侃：a heavy / weighty tome。\n注意：tome 强调“又大又厚”，不等于“杰作”。表示“杰作、代表作”应说 masterpiece / magnum opus。",
+  "mnemonic": "读音：tome /toʊm/ 与 home、dome 押韵。\n拼写陷阱：tomb（坟墓）读 /tuːm/，tome 读 /toʊm/，别混。\n词源：希腊语 tomos（切下的一段、一卷）。",
+  "hard": false,
+  "note": "常见搭配：a hefty / massive / weighty tome；a dusty tome（积灰的旧书）；a leather-bound tome。tome 本身已含“大”的意思，所以 big tome 有点重复，但很常见",
+  "examples": [
+    {
+      "en": "He spent years writing a 900-page tome on the Roman Empire.",
+      "zh": "他花了多年写成一部九百页的罗马帝国大部头著作。"
+    },
+    {
+      "en": "She dropped a heavy tome on the desk.",
+      "zh": "她把一本厚重的大书扔在了桌上。"
+    },
+    {
+      "en": "I have no time to read such a big tome.",
+      "zh": "我没时间读这么厚的大部头。"
+    }
+  ],
+  "added": "2026-11-07"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>
