@@ -122,6 +122,27 @@ h3 small{font:400 .72rem var(--sans);color:var(--warn-ink)}
 .meaning{margin:11px 0 9px;font-size:1rem}
 .use{display:inline-block;margin:0 0 12px;padding:1px 10px;color:var(--muted);font-size:.8rem;background:color-mix(in srgb,var(--c) 9%,transparent);border-radius:7px}
 .use strong{color:var(--c);font-weight:600}
+/* ---------- 释义分行与标签配色 ---------- */
+.meaning .ml,.rich .ml{margin:0 0 6px}
+.meaning .ml:last-child,.rich .ml:last-child{margin-bottom:0}
+.ml.nl{padding-left:1.6em;text-indent:-1.6em}
+.ml.nl .nb{display:inline-block;width:1.6em;text-indent:0;font-weight:700;color:var(--c)}
+.ml.bl{padding-left:1.1em;text-indent:-1.1em}
+.ml.bl::before{content:"·";display:inline-block;width:1.1em;text-indent:0;font-weight:700;color:var(--c)}
+.hw{font-weight:700;color:var(--ink)}
+.lbl{font-weight:700;--lc:#697186;color:var(--lc)}
+.lbl-syn{--lc:#1f8a4c}
+.lbl-ant{--lc:#c0392b}
+.lbl-cmp{--lc:#c26a00}
+.lbl-ex{--lc:#3b55b5}
+.lbl-warn{--lc:#b4232c}
+.lbl-misc{--lc:#7a45c0}
+.ml:has(.lbl-warn){padding:4px 10px;border-radius:8px;background:color-mix(in srgb,#e0a100 14%,transparent)}
+.note{margin:4px 0 12px;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,var(--c) 7%,transparent);border:1px solid color-mix(in srgb,var(--c) 22%,transparent)}
+.note>strong{display:block;font-size:.78rem;letter-spacing:.1em;color:var(--c);margin-bottom:4px}
+.note .rich{font-size:.92rem}
+.mnemonic .rich{font-size:.95rem}
+@media(prefers-color-scheme:dark){.lbl-syn{--lc:#5fd08d}.lbl-ant{--lc:#f27a6c}.lbl-cmp{--lc:#f0a840}.lbl-ex{--lc:#8fa3ff}.lbl-warn{--lc:#ff8f86}.lbl-misc{--lc:#bb92f2}}
 .examples{border-top:1px dashed var(--line);padding-top:10px}
 .example{padding:5px 0 5px 12px;margin:3px 0;border-left:3px solid color-mix(in srgb,var(--c) 40%,transparent)}
 .en{font-weight:560}

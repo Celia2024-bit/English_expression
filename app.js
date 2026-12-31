@@ -3,6 +3,33 @@
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 
+const LABELS = {
+  syn: ['近义词', '同义词', '近义', '同义', '同类总结语', '同类说法', '同类俚语', '同类'],
+  ant: ['反义词', '反义', '相反'],
+  cmp: ['注意区分', '对比', '区别', '区分', '强度'],
+  ex: ['常见句式', '常见搭配', '常见', '句式', '搭配', '用法', '例句', '例如', '例子', '例', '变体'],
+  warn: ['注意', '提醒', '拼写陷阱', '拼写'],
+  misc: ['备注', '另一个常见义', '另一个字面义', '字面义', '字面画面', '本义', '原义', '比喻义', '相关词', '相关', '派生', '词源', '读音', '画面', '拆词', '词根', '同源词', '同源', '变形', '重音', '原因', '补充', '另']
+};
+const LABEL_LIST = Object.entries(LABELS).flatMap(([k, a]) => a.map(w => [w, k])).sort((a, b) => b[0].length - a[0].length);
+const LABEL_KIND = new Map(LABEL_LIST);
+const LABEL_RE = new RegExp('^(' + LABEL_LIST.map(x => x[0]).join('|') + ')[^：。\\n]{0,24}：');
+const NUM_RE = /^([①-⑩])\s*/;
+const HEADWORD_RE = /^[A-Za-z][^：。\n]{0,48}：/;
+
+// 一行一块；①② 悬挂缩进；"· " 开头为列表项；近义/反义/对比/例/注意等标签加粗配色，英文词条加粗
+function richHtml(s) {
+  return String(s ?? '').split('\n').filter(l => l.trim()).map(raw => {
+    let line = raw, cls = 'ml', num = '', m;
+    if ((m = line.match(NUM_RE))) { num = m[1]; line = line.slice(m[0].length); cls += ' nl'; }
+    else if (line.startsWith('· ')) { line = line.slice(2); cls += ' bl'; }
+    let head = '', headCls = '';
+    if ((m = line.match(LABEL_RE))) { head = m[0]; headCls = 'lbl lbl-' + LABEL_KIND.get(m[1]); }
+    else if ((m = line.match(HEADWORD_RE))) { head = m[0]; headCls = 'hw'; }
+    return `<div class="${cls}">${num ? `<span class="nb">${num}</span>` : ''}${head ? `<b class="${headCls}">${esc(head)}</b>` : ''}${esc(line.slice(head.length))}</div>`;
+  }).join('');
+}
+
 const state = {
   meta: {title: 'English Expression Toolkit', subtitle: '英语表达速查手册'},
   categories: [],
@@ -93,7 +120,7 @@ function cardHtml(id) {
   return `<article class="card${pending ? ' unsaved' : ''}" data-id="${esc(id)}" data-search="${esc(searchText(d))}"${state.editing ? ' draggable="true"' : ''}>
 <button type="button" class="edit-btn edit-only" data-act="edit-card" title="编辑这条表达">编辑</button><button type="button" class="del edit-only" data-act="del-card" title="从该分类移除">×</button>
 <div class="card-top"><h3>${title}${pending ? ' <small>（未保存）</small>' : state.modified.has(id) ? ' <small>（已修改，未保存）</small>' : ''}</h3>${d.tag ? `<span class="tag" data-tone="${toneOf(d.tag)}">${esc(d.tag)}</span>` : ''}</div>
-<p class="meaning">${esc(d.meaning)}</p>
+<div class="meaning">${richHtml(d.meaning)}</div>
 ${d.use ? `<p class="use"><strong>快速定位：</strong>${esc(d.use)}</p>` : ''}
 <div class="examples">${d.examples.map(e => `<div class="example"><div class="en">${esc(e.en)}</div><div class="zh">${esc(e.zh)}</div></div>`).join('')}</div>
 ${d.added ? `<div class="added">${esc(d.added)}</div>` : ''}
@@ -186,9 +213,9 @@ ${w.hard ? '<div class="hard-badge">重点词 · 反复复习</div>' : ''}
 <div class="card-top"><h3 class="word">${title}${mark}</h3>${w.pos ? `<span class="tag" data-tone="通用">${esc(w.pos)}</span>` : ''}</div>
 ${w.syllables ? `<div class="syll">${syllablesHtml(w.syllables)}</div>` : ''}
 ${w.phonetic ? `<div class="phon"><span class="ipa">${esc(w.phonetic)}</span><button type="button" class="speak" data-speak="${esc(w.word)}" title="朗读">▶ 发音</button></div>` : ''}
-<p class="meaning">${esc(w.meaning).replace(/\n/g, '<br>')}</p>
-${w.mnemonic ? `<div class="mnemonic"><strong>记忆法</strong><p>${esc(w.mnemonic).replace(/\n/g, '<br>')}</p></div>` : ''}
-${w.note ? `<p class="use"><strong>补充：</strong>${esc(w.note)}</p>` : ''}
+<div class="meaning">${richHtml(w.meaning)}</div>
+${w.mnemonic ? `<div class="mnemonic"><strong>记忆法</strong><div class="rich">${richHtml(w.mnemonic)}</div></div>` : ''}
+${w.note ? `<div class="note"><strong>补充</strong><div class="rich">${richHtml(w.note)}</div></div>` : ''}
 <div class="examples">${(w.examples || []).map(e => `<div class="example"><div class="en">${esc(e.en)}</div><div class="zh">${esc(e.zh)}</div></div>`).join('')}</div>
 ${w.added ? `<div class="added">${esc(w.added)}</div>` : ''}
 </article>`;
