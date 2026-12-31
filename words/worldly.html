@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>worldly｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">worldly</h1><span class="tag" data-tone="通用">adj.</span></div>
+<div class="syll"><b class="stress">world</b>-ly</div>
+<div class="phon"><span class="ipa">/ˈwɜːrldli/（英 /ˈwɜːldli/）</span><button type="button" class="speak" data-speak="worldly" title="朗读">▶ 发音</button></div>
+<p class="meaning">① 世俗的；尘世的；物质的（关心金钱、地位、享乐等现实世界的事，与 spiritual 精神的相对）：worldly goods / possessions（世俗财物）；worldly success（世俗意义上的成功）。<br>② 老于世故的；见多识广的（≈ worldly-wise）：a worldly man。<br>the worldly：世俗之人（the + 形容词＝一类人，本身就是复数，不加 s，不说 the worldlies；单个人要说 a worldly person）。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>拼写是 worldly（含 world 世界），不是 wordly（word 是“词”）。<br>-ly 在这里是形容词后缀（像 friendly、lovely），不是副词。<br>真正的名词是 worldling（世俗之人，较少用）。</p></div>
+<p class="use"><strong>补充：</strong>相关词：worldly-wise（老练的）；unworldly（不谙世事的；超脱凡俗的）；otherworldly（超凡脱俗的；不属于这个世界的）；worldly goods / possessions / pleasures</p>
+<div class="examples"><div class="example"><div class="en">He gave away all his worldly possessions.</div><div class="zh">他把自己所有的世俗财物都送了人。</div></div><div class="example"><div class="en">She is much more worldly than her sister.</div><div class="zh">她比她妹妹世故得多。</div></div><div class="example"><div class="en">The monks gave up worldly pleasures.</div><div class="zh">僧侣们放弃了世俗的享乐。</div></div><div class="example"><div class="en">The worldly are often more interested in status than in kindness.</div><div class="zh">世俗之人往往更在乎地位而不是善良。</div></div></div>
+<div class="added">添加于 2026-11-09</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "worldly",
+  "word": "worldly",
+  "phonetic": "/ˈwɜːrldli/（英 /ˈwɜːldli/）",
+  "pos": "adj.",
+  "syllables": "WORLD-ly",
+  "meaning": "① 世俗的；尘世的；物质的（关心金钱、地位、享乐等现实世界的事，与 spiritual 精神的相对）：worldly goods / possessions（世俗财物）；worldly success（世俗意义上的成功）。\n② 老于世故的；见多识广的（≈ worldly-wise）：a worldly man。\nthe worldly：世俗之人（the + 形容词＝一类人，本身就是复数，不加 s，不说 the worldlies；单个人要说 a worldly person）。",
+  "mnemonic": "拼写是 worldly（含 world 世界），不是 wordly（word 是“词”）。\n-ly 在这里是形容词后缀（像 friendly、lovely），不是副词。\n真正的名词是 worldling（世俗之人，较少用）。",
+  "hard": false,
+  "note": "相关词：worldly-wise（老练的）；unworldly（不谙世事的；超脱凡俗的）；otherworldly（超凡脱俗的；不属于这个世界的）；worldly goods / possessions / pleasures",
+  "examples": [
+    {
+      "en": "He gave away all his worldly possessions.",
+      "zh": "他把自己所有的世俗财物都送了人。"
+    },
+    {
+      "en": "She is much more worldly than her sister.",
+      "zh": "她比她妹妹世故得多。"
+    },
+    {
+      "en": "The monks gave up worldly pleasures.",
+      "zh": "僧侣们放弃了世俗的享乐。"
+    },
+    {
+      "en": "The worldly are often more interested in status than in kindness.",
+      "zh": "世俗之人往往更在乎地位而不是善良。"
+    }
+  ],
+  "added": "2026-11-09"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

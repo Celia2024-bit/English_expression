@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fart｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">fart</h1><span class="tag" data-tone="通用">v. / n.</span></div>
+<div class="syll"><b class="stress">fart</b></div>
+<div class="phon"><span class="ipa">/fɑːrt/（英 /fɑːt/）</span><button type="button" class="speak" data-speak="fart" title="朗读">▶ 发音</button></div>
+<p class="meaning">放屁；屁（口语，略粗俗，较随便，多用于熟人之间或开玩笑）。<br>礼貌、委婉的说法：pass gas（美）/ break wind（英，较书面或带调侃）。<br>俚语：an old fart ＝ 无趣的老古板；fart around ＝ 游手好闲、瞎混、不干正事。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>拟声感很强：f-art，一声“噗”。常出现在儿童幽默里（fart joke）。</p></div>
+<p class="use"><strong>补充：</strong>常见搭配：fart around / about（瞎混）；an old fart（老古板，贬义）；a fart joke（放屁的笑话）；正式场合不要用</p>
+<div class="examples"><div class="example"><div class="en">Someone farted in the elevator.</div><div class="zh">有人在电梯里放了个屁。</div></div><div class="example"><div class="en">Stop farting around and get to work!</div><div class="zh">别瞎混了，去干活！</div></div><div class="example"><div class="en">He&#39;s a boring old fart.</div><div class="zh">他是个无趣的老古板。</div></div><div class="example"><div class="en">The kids burst out laughing at the fart joke.</div><div class="zh">孩子们听到放屁的笑话就大笑起来。</div></div></div>
+<div class="added">添加于 2026-11-09</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "fart",
+  "word": "fart",
+  "phonetic": "/fɑːrt/（英 /fɑːt/）",
+  "pos": "v. / n.",
+  "syllables": "FART",
+  "meaning": "放屁；屁（口语，略粗俗，较随便，多用于熟人之间或开玩笑）。\n礼貌、委婉的说法：pass gas（美）/ break wind（英，较书面或带调侃）。\n俚语：an old fart ＝ 无趣的老古板；fart around ＝ 游手好闲、瞎混、不干正事。",
+  "mnemonic": "拟声感很强：f-art，一声“噗”。常出现在儿童幽默里（fart joke）。",
+  "hard": false,
+  "note": "常见搭配：fart around / about（瞎混）；an old fart（老古板，贬义）；a fart joke（放屁的笑话）；正式场合不要用",
+  "examples": [
+    {
+      "en": "Someone farted in the elevator.",
+      "zh": "有人在电梯里放了个屁。"
+    },
+    {
+      "en": "Stop farting around and get to work!",
+      "zh": "别瞎混了，去干活！"
+    },
+    {
+      "en": "He's a boring old fart.",
+      "zh": "他是个无趣的老古板。"
+    },
+    {
+      "en": "The kids burst out laughing at the fart joke.",
+      "zh": "孩子们听到放屁的笑话就大笑起来。"
+    }
+  ],
+  "added": "2026-11-09"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>legend｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">legend</h1><span class="tag" data-tone="通用">n.</span></div>
+<div class="syll"><b class="stress">leg</b>-end</div>
+<div class="phon"><span class="ipa">/ˈledʒənd/</span><button type="button" class="speak" data-speak="legend" title="朗读">▶ 发音</button></div>
+<p class="meaning">① 传奇；传说（流传下来、带有夸张成分的故事）：the legend of King Arthur。<br>② 传奇人物；（某领域的）泰斗：a living legend（活着的传奇）；a sports / music legend。<br>③ （地图、图表的）图例；说明文字。<br>④ （英式口语）大好人；太棒的人：You’re a legend!（谢谢你，你太棒了！）<br>形容词 legendary：传奇的；极负盛名的。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>拼写：leg-end，中间的 g 读 /dʒ/。<br>词源：拉丁语 legenda（“应被朗读的东西”，来自 legere“读”）→ 世代传诵的故事。同源：legible（易读的）、lecture（讲课）。</p></div>
+<p class="use"><strong>补充：</strong>搭配：an urban legend（都市传说）；become a legend；legendary status；对比 myth：myth 多指神话（神、神话人物），legend 多与真实的人物或事件有关</p>
+<div class="examples"><div class="example"><div class="en">The legend says that a dragon once lived in this cave.</div><div class="zh">传说这个山洞里曾住着一条龙。</div></div><div class="example"><div class="en">He is a living legend in the music world.</div><div class="zh">他是乐坛活着的传奇。</div></div><div class="example"><div class="en">Check the map legend to see what the symbols mean.</div><div class="zh">看看地图的图例，就知道这些符号是什么意思。</div></div><div class="example"><div class="en">Thanks for covering my shift — you’re a legend!</div><div class="zh">谢谢你帮我顶班——你太棒了！</div></div></div>
+<div class="added">添加于 2026-11-10</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "legend",
+  "word": "legend",
+  "phonetic": "/ˈledʒənd/",
+  "pos": "n.",
+  "syllables": "LEG-end",
+  "meaning": "① 传奇；传说（流传下来、带有夸张成分的故事）：the legend of King Arthur。\n② 传奇人物；（某领域的）泰斗：a living legend（活着的传奇）；a sports / music legend。\n③ （地图、图表的）图例；说明文字。\n④ （英式口语）大好人；太棒的人：You’re a legend!（谢谢你，你太棒了！）\n形容词 legendary：传奇的；极负盛名的。",
+  "mnemonic": "拼写：leg-end，中间的 g 读 /dʒ/。\n词源：拉丁语 legenda（“应被朗读的东西”，来自 legere“读”）→ 世代传诵的故事。同源：legible（易读的）、lecture（讲课）。",
+  "hard": false,
+  "note": "搭配：an urban legend（都市传说）；become a legend；legendary status；对比 myth：myth 多指神话（神、神话人物），legend 多与真实的人物或事件有关",
+  "examples": [
+    {
+      "en": "The legend says that a dragon once lived in this cave.",
+      "zh": "传说这个山洞里曾住着一条龙。"
+    },
+    {
+      "en": "He is a living legend in the music world.",
+      "zh": "他是乐坛活着的传奇。"
+    },
+    {
+      "en": "Check the map legend to see what the symbols mean.",
+      "zh": "看看地图的图例，就知道这些符号是什么意思。"
+    },
+    {
+      "en": "Thanks for covering my shift — you’re a legend!",
+      "zh": "谢谢你帮我顶班——你太棒了！"
+    }
+  ],
+  "added": "2026-11-10"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

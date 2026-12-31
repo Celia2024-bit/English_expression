@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>narrative｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">narrative</h1><span class="tag" data-tone="通用">n. / adj.</span></div>
+<div class="syll"><b class="stress">nar</b>-ra-tive</div>
+<div class="phon"><span class="ipa">/ˈnærətɪv/</span><button type="button" class="speak" data-speak="narrative" title="朗读">▶ 发音</button></div>
+<p class="meaning">名词：叙述；叙事；故事（对一连串事件的讲述，通常带着某个视角和一条主线）。<br>比喻义：（对某件事的）说法；叙事；论调：the dominant narrative（主流叙事）；control the narrative（掌控话语权、让大家按自己的说法来理解）。<br>形容词：叙述的；叙事的（a narrative poem 叙事诗）。<br>对比 story：story 更口语、泛指故事；narrative 偏正式，强调“叙述的方式和角度”。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>词根 narr-（拉丁语 narrare，讲述）。同源词：narrate（v. 叙述）、narrator（n. 叙述者、旁白）、narration（n. 叙述）。</p></div>
+<p class="use"><strong>补充：</strong>常见搭配：a compelling / gripping narrative（引人入胜的叙事）；the official narrative（官方说法）；shape / change / control the narrative；narrative structure；a first-person narrative</p>
+<div class="examples"><div class="example"><div class="en">The film tells a gripping narrative of survival.</div><div class="zh">这部电影讲述了一个扣人心弦的求生故事。</div></div><div class="example"><div class="en">The company is trying to control the narrative after the scandal.</div><div class="zh">丑闻之后，公司正试图掌控舆论的说法。</div></div><div class="example"><div class="en">The official narrative doesn&#39;t match what witnesses saw.</div><div class="zh">官方的说法与目击者所见不符。</div></div><div class="example"><div class="en">She writes in a first-person narrative.</div><div class="zh">她用第一人称叙述来写作。</div></div></div>
+<div class="added">添加于 2026-11-09</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "narrative",
+  "word": "narrative",
+  "phonetic": "/ˈnærətɪv/",
+  "pos": "n. / adj.",
+  "syllables": "NAR-ra-tive",
+  "meaning": "名词：叙述；叙事；故事（对一连串事件的讲述，通常带着某个视角和一条主线）。\n比喻义：（对某件事的）说法；叙事；论调：the dominant narrative（主流叙事）；control the narrative（掌控话语权、让大家按自己的说法来理解）。\n形容词：叙述的；叙事的（a narrative poem 叙事诗）。\n对比 story：story 更口语、泛指故事；narrative 偏正式，强调“叙述的方式和角度”。",
+  "mnemonic": "词根 narr-（拉丁语 narrare，讲述）。同源词：narrate（v. 叙述）、narrator（n. 叙述者、旁白）、narration（n. 叙述）。",
+  "hard": false,
+  "note": "常见搭配：a compelling / gripping narrative（引人入胜的叙事）；the official narrative（官方说法）；shape / change / control the narrative；narrative structure；a first-person narrative",
+  "examples": [
+    {
+      "en": "The film tells a gripping narrative of survival.",
+      "zh": "这部电影讲述了一个扣人心弦的求生故事。"
+    },
+    {
+      "en": "The company is trying to control the narrative after the scandal.",
+      "zh": "丑闻之后，公司正试图掌控舆论的说法。"
+    },
+    {
+      "en": "The official narrative doesn't match what witnesses saw.",
+      "zh": "官方的说法与目击者所见不符。"
+    },
+    {
+      "en": "She writes in a first-person narrative.",
+      "zh": "她用第一人称叙述来写作。"
+    }
+  ],
+  "added": "2026-11-09"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>
