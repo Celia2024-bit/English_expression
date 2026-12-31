@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>stubborn｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">stubborn</h1><span class="tag" data-tone="通用">adj.</span></div>
+<div class="syll"><b class="stress">stub</b>-born</div>
+<div class="phon"><span class="ipa">/ˈstʌbərn/</span><button type="button" class="speak" data-speak="stubborn" title="朗读">▶ 发音</button></div>
+<p class="meaning">① 固执的；倔强的（认定了就不肯改变想法或做法，常带贬义）：a stubborn child / mule。<br>② 顽固的；难以去除（或治愈）的：a stubborn stain / cough / fever。<br>对比：obstinate（更书面，贬义更重）；persistent / determined（坚持不懈，褒义）；headstrong（任性、一意孤行）。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>固定搭配：as stubborn as a mule（像骡子一样倔）。污渍、咳嗽“赖着不走”也可以用 stubborn，画面是同一个“死活不松口”。</p></div>
+<p class="use"><strong>补充：</strong>派生：stubbornly（adv.）、stubbornness（n.）；搭配：a stubborn streak（倔脾气）；stubbornly refuse to…（顽固地拒绝）；stubborn resistance（顽强抵抗，中性偏褒）；stubborn inflation（居高不下的通胀）</p>
+<div class="examples"><div class="example"><div class="en">He&#39;s too stubborn to admit he was wrong.</div><div class="zh">他太固执，不肯承认自己错了。</div></div><div class="example"><div class="en">My dad has a stubborn streak.</div><div class="zh">我爸有股倔脾气。</div></div><div class="example"><div class="en">This stubborn stain just won&#39;t come out.</div><div class="zh">这块顽固的污渍怎么也洗不掉。</div></div><div class="example"><div class="en">She stubbornly refused to ask for help.</div><div class="zh">她固执地不肯求助。</div></div></div>
+<div class="added">添加于 2026-11-12</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "stubborn",
+  "word": "stubborn",
+  "phonetic": "/ˈstʌbərn/",
+  "pos": "adj.",
+  "syllables": "STUB-born",
+  "meaning": "① 固执的；倔强的（认定了就不肯改变想法或做法，常带贬义）：a stubborn child / mule。\n② 顽固的；难以去除（或治愈）的：a stubborn stain / cough / fever。\n对比：obstinate（更书面，贬义更重）；persistent / determined（坚持不懈，褒义）；headstrong（任性、一意孤行）。",
+  "mnemonic": "固定搭配：as stubborn as a mule（像骡子一样倔）。污渍、咳嗽“赖着不走”也可以用 stubborn，画面是同一个“死活不松口”。",
+  "hard": false,
+  "note": "派生：stubbornly（adv.）、stubbornness（n.）；搭配：a stubborn streak（倔脾气）；stubbornly refuse to…（顽固地拒绝）；stubborn resistance（顽强抵抗，中性偏褒）；stubborn inflation（居高不下的通胀）",
+  "examples": [
+    {
+      "en": "He's too stubborn to admit he was wrong.",
+      "zh": "他太固执，不肯承认自己错了。"
+    },
+    {
+      "en": "My dad has a stubborn streak.",
+      "zh": "我爸有股倔脾气。"
+    },
+    {
+      "en": "This stubborn stain just won't come out.",
+      "zh": "这块顽固的污渍怎么也洗不掉。"
+    },
+    {
+      "en": "She stubbornly refused to ask for help.",
+      "zh": "她固执地不肯求助。"
+    }
+  ],
+  "added": "2026-11-12"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

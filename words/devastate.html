@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>devastate｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">devastate</h1><span class="tag" data-tone="通用">v.</span></div>
+<div class="syll"><b class="stress">dev</b>-as-tate</div>
+<div class="phon"><span class="ipa">/ˈdevəsteɪt/</span><button type="button" class="speak" data-speak="devastate" title="朗读">▶ 发音</button></div>
+<p class="meaning">① 摧毁；使遭严重破坏（大范围的毁灭）：The hurricane devastated the coast。<br>② 使极度悲痛、震惊（常用被动 be devastated）：I was devastated when I heard the news。<br>对比：destroy（毁坏，范围不一定大）；ravage（肆虐、蹂躏，强调持续的破坏）；shatter（击碎，多用于梦想、信心）。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>词源：de-（彻底）+ 拉丁语 vastus（空旷的、荒芜的）→ 使彻底变成一片荒地。同源词 vast（辽阔的）。</p></div>
+<p class="use"><strong>补充：</strong>形容词 devastating（毁灭性的；令人震惊的：a devastating blow / loss）；devastated（极度悲痛的）；名词 devastation；口语夸张：devastatingly handsome（帅得要命）；对比：ravage（见生词本）</p>
+<div class="examples"><div class="example"><div class="en">The flood devastated several villages.</div><div class="zh">洪水摧毁了好几个村庄。</div></div><div class="example"><div class="en">We were devastated by the loss of our dog.</div><div class="zh">我们因为失去了爱犬而悲痛欲绝。</div></div><div class="example"><div class="en">The news was a devastating blow to the team.</div><div class="zh">这个消息对团队是毁灭性的打击。</div></div><div class="example"><div class="en">The war left the country in devastation.</div><div class="zh">战争使这个国家满目疮痍。</div></div></div>
+<div class="added">添加于 2026-11-12</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "devastate",
+  "word": "devastate",
+  "phonetic": "/ˈdevəsteɪt/",
+  "pos": "v.",
+  "syllables": "DEV-as-tate",
+  "meaning": "① 摧毁；使遭严重破坏（大范围的毁灭）：The hurricane devastated the coast。\n② 使极度悲痛、震惊（常用被动 be devastated）：I was devastated when I heard the news。\n对比：destroy（毁坏，范围不一定大）；ravage（肆虐、蹂躏，强调持续的破坏）；shatter（击碎，多用于梦想、信心）。",
+  "mnemonic": "词源：de-（彻底）+ 拉丁语 vastus（空旷的、荒芜的）→ 使彻底变成一片荒地。同源词 vast（辽阔的）。",
+  "hard": false,
+  "note": "形容词 devastating（毁灭性的；令人震惊的：a devastating blow / loss）；devastated（极度悲痛的）；名词 devastation；口语夸张：devastatingly handsome（帅得要命）；对比：ravage（见生词本）",
+  "examples": [
+    {
+      "en": "The flood devastated several villages.",
+      "zh": "洪水摧毁了好几个村庄。"
+    },
+    {
+      "en": "We were devastated by the loss of our dog.",
+      "zh": "我们因为失去了爱犬而悲痛欲绝。"
+    },
+    {
+      "en": "The news was a devastating blow to the team.",
+      "zh": "这个消息对团队是毁灭性的打击。"
+    },
+    {
+      "en": "The war left the country in devastation.",
+      "zh": "战争使这个国家满目疮痍。"
+    }
+  ],
+  "added": "2026-11-12"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

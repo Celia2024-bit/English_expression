@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>strategy｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">strategy</h1><span class="tag" data-tone="通用">n.</span></div>
+<div class="syll"><b class="stress">strat</b>-e-gy</div>
+<div class="phon"><span class="ipa">/ˈstrætədʒi/</span><button type="button" class="speak" data-speak="strategy" title="朗读">▶ 发音</button></div>
+<p class="meaning">① 策略；战略（为达成目标而制定的整体计划、大方向）：a marketing / business strategy。<br>② 对比 tactic：strategy 是“怎么赢整场仗”的大方向；tactic(s) 是“这一步怎么走”的具体手段。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>词源：希腊语 strategos＝“将军”（stratos 军队 + agein 带领）。将军运筹全局 → 战略；tactic 来自“排列、部署”，是战场上具体的排兵布阵。</p></div>
+<p class="use"><strong>补充：</strong>派生：strategic（adj. 战略的）、strategize（v. 制定策略）、strategist（n. 策略师）；搭配：develop / adopt / implement a strategy；an exit strategy（退出策略）；a coping strategy（应对策略）；a win-win strategy</p>
+<div class="examples"><div class="example"><div class="en">We need a long-term strategy, not a quick fix.</div><div class="zh">我们需要的是长期策略，而不是临时补救。</div></div><div class="example"><div class="en">The company changed its marketing strategy last year.</div><div class="zh">公司去年调整了营销策略。</div></div><div class="example"><div class="en">Strategy is about the big picture; tactics are about the details.</div><div class="zh">战略关乎全局，战术关乎细节。</div></div><div class="example"><div class="en">What&#39;s your exit strategy if the project fails?</div><div class="zh">如果项目失败，你的退出策略是什么？</div></div></div>
+<div class="added">添加于 2026-11-12</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "strategy",
+  "word": "strategy",
+  "phonetic": "/ˈstrætədʒi/",
+  "pos": "n.",
+  "syllables": "STRAT-e-gy",
+  "meaning": "① 策略；战略（为达成目标而制定的整体计划、大方向）：a marketing / business strategy。\n② 对比 tactic：strategy 是“怎么赢整场仗”的大方向；tactic(s) 是“这一步怎么走”的具体手段。",
+  "mnemonic": "词源：希腊语 strategos＝“将军”（stratos 军队 + agein 带领）。将军运筹全局 → 战略；tactic 来自“排列、部署”，是战场上具体的排兵布阵。",
+  "hard": false,
+  "note": "派生：strategic（adj. 战略的）、strategize（v. 制定策略）、strategist（n. 策略师）；搭配：develop / adopt / implement a strategy；an exit strategy（退出策略）；a coping strategy（应对策略）；a win-win strategy",
+  "examples": [
+    {
+      "en": "We need a long-term strategy, not a quick fix.",
+      "zh": "我们需要的是长期策略，而不是临时补救。"
+    },
+    {
+      "en": "The company changed its marketing strategy last year.",
+      "zh": "公司去年调整了营销策略。"
+    },
+    {
+      "en": "Strategy is about the big picture; tactics are about the details.",
+      "zh": "战略关乎全局，战术关乎细节。"
+    },
+    {
+      "en": "What's your exit strategy if the project fails?",
+      "zh": "如果项目失败，你的退出策略是什么？"
+    }
+  ],
+  "added": "2026-11-12"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>

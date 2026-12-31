@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tragedy｜English Expression Toolkit</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:,">
+</head>
+<body class="detail-page">
+<main class="detail-main">
+<p><a class="back" href="../index.html#words">← 返回生词本</a></p>
+<article class="card detail-card word-card">
+<div class="card-top"><h1 class="detail-title word">tragedy</h1><span class="tag" data-tone="通用">n.</span></div>
+<div class="syll"><b class="stress">traj</b>-e-dy</div>
+<div class="phon"><span class="ipa">/ˈtrædʒədi/</span><button type="button" class="speak" data-speak="tragedy" title="朗读">▶ 发音</button></div>
+<p class="meaning">① 不幸；悲惨的事件（造成重大伤亡或深重痛苦）：a national / personal tragedy。<br>② 悲剧（戏剧体裁，反义 comedy）：a Greek tragedy。<br>③ 憾事、可惜的事（口语里带感叹）：It&#39;s a tragedy that…。<br>对比：misfortune / bad luck（倒霉，程度轻）；tragedy 程度重，常涉及死亡或毁灭。</p>
+<div class="mnemonic"><strong>记忆法</strong><p>词源：希腊语 tragōidia，一般认为是“山羊之歌”（tragos 山羊 + ōidē 歌），与古希腊祭祀酒神的仪式有关。</p></div>
+<p class="use"><strong>补充：</strong>形容词 tragic /ˈtrædʒɪk/，副词 tragically；搭配：avert / prevent a tragedy（避免悲剧）；a tragedy waiting to happen（迟早出事）；the tragedy of the commons（公地悲剧）；tragic accident / loss</p>
+<div class="examples"><div class="example"><div class="en">The earthquake was a tragedy for the whole region.</div><div class="zh">这场地震对整个地区是一场悲剧。</div></div><div class="example"><div class="en">Her death was a personal tragedy for the family.</div><div class="zh">她的离世对这个家庭是一场不幸。</div></div><div class="example"><div class="en">Shakespeare wrote both comedies and tragedies.</div><div class="zh">莎士比亚既写喜剧也写悲剧。</div></div><div class="example"><div class="en">It&#39;s a tragedy that so much food gets wasted.</div><div class="zh">这么多食物被浪费，真是令人痛心。</div></div></div>
+<div class="added">添加于 2026-11-12</div>
+</article>
+</main>
+<script type="application/json" id="word-data">
+{
+  "id": "tragedy",
+  "word": "tragedy",
+  "phonetic": "/ˈtrædʒədi/",
+  "pos": "n.",
+  "syllables": "TRAJ-e-dy",
+  "meaning": "① 不幸；悲惨的事件（造成重大伤亡或深重痛苦）：a national / personal tragedy。\n② 悲剧（戏剧体裁，反义 comedy）：a Greek tragedy。\n③ 憾事、可惜的事（口语里带感叹）：It's a tragedy that…。\n对比：misfortune / bad luck（倒霉，程度轻）；tragedy 程度重，常涉及死亡或毁灭。",
+  "mnemonic": "词源：希腊语 tragōidia，一般认为是“山羊之歌”（tragos 山羊 + ōidē 歌），与古希腊祭祀酒神的仪式有关。",
+  "hard": false,
+  "note": "形容词 tragic /ˈtrædʒɪk/，副词 tragically；搭配：avert / prevent a tragedy（避免悲剧）；a tragedy waiting to happen（迟早出事）；the tragedy of the commons（公地悲剧）；tragic accident / loss",
+  "examples": [
+    {
+      "en": "The earthquake was a tragedy for the whole region.",
+      "zh": "这场地震对整个地区是一场悲剧。"
+    },
+    {
+      "en": "Her death was a personal tragedy for the family.",
+      "zh": "她的离世对这个家庭是一场不幸。"
+    },
+    {
+      "en": "Shakespeare wrote both comedies and tragedies.",
+      "zh": "莎士比亚既写喜剧也写悲剧。"
+    },
+    {
+      "en": "It's a tragedy that so much food gets wasted.",
+      "zh": "这么多食物被浪费，真是令人痛心。"
+    }
+  ],
+  "added": "2026-11-12"
+}
+</script>
+<script>
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-speak]');
+  if (!b || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(b.dataset.speak);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+});
+</script>
+</body>
+</html>
