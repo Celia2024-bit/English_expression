@@ -122,6 +122,21 @@ h3 small{font:400 .72rem var(--sans);color:var(--warn-ink)}
 .meaning{margin:11px 0 9px;font-size:1rem}
 .use{display:inline-block;margin:0 0 12px;padding:1px 10px;color:var(--muted);font-size:.8rem;background:color-mix(in srgb,var(--c) 9%,transparent);border-radius:7px}
 .use strong{color:var(--c);font-weight:600}
+/* ---------- 对比页：多个易混词，各带发音按钮 ---------- */
+.wi-list{display:grid;gap:10px;margin:14px 0 6px}
+.wi{padding:12px 16px;border:1px solid var(--line);border-left:4px solid var(--c);border-radius:12px;background:color-mix(in srgb,var(--c) 5%,transparent)}
+.wi-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.wi-word{font:700 1.35rem var(--serif);letter-spacing:.04em}
+.wi-word .stress{color:var(--c);font-size:1.12em;font-weight:800}
+.wi-head .ipa{color:var(--muted)}
+.wi-head .speak{margin-left:auto}
+.wi-body{margin-top:6px}
+.wi-ex{margin-top:4px;padding-left:10px;border-left:2px solid color-mix(in srgb,var(--c) 35%,transparent);font-size:.95rem}
+.wi-ex .en{font-weight:560;margin-right:10px}
+.wi-ex .zh{color:var(--muted);font-size:.88rem}
+.wi-chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 8px}
+.wi-chips .speak{font-size:.82rem;padding:3px 10px}
+
 /* ---------- 释义分行与标签配色 ---------- */
 .meaning .ml,.rich .ml{margin:0 0 6px}
 .meaning .ml:last-child,.rich .ml:last-child{margin-bottom:0}

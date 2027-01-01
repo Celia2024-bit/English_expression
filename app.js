@@ -197,7 +197,7 @@ document.addEventListener('click', e => {
   card.classList.add('flash');
 });
 
-const wordSearchText = w => [w.word, w.phonetic, w.pos, w.meaning, w.note, w.mnemonic, w.syllables, ...(w.examples || []).flatMap(e => [e.en, e.zh])].join(' ').toLowerCase();
+const wordSearchText = w => [w.word, w.phonetic, w.pos, w.meaning, w.note, ...(w.items || []).flatMap(it => [it.word, it.meaning]), w.mnemonic, w.syllables, ...(w.examples || []).flatMap(e => [e.en, e.zh])].join(' ').toLowerCase();
 
 function syllablesHtml(str) {
   return str.split(/([-·\s/()]+)/).map(t => /^[A-Z]{2,}$/.test(t) ? `<b class="stress">${esc(t.toLowerCase())}</b>` : esc(t)).join('');
@@ -212,6 +212,7 @@ function wordCardHtml(w) {
 ${w.hard ? '<div class="hard-badge">重点词 · 反复复习</div>' : ''}
 <div class="card-top"><h3 class="word">${title}${mark}</h3>${w.pos ? `<span class="tag" data-tone="通用">${esc(w.pos)}</span>` : ''}</div>
 ${w.syllables ? `<div class="syll">${syllablesHtml(w.syllables)}</div>` : ''}
+${(w.items || []).length ? `<div class="wi-chips">${w.items.map(it => `<button type="button" class="speak" data-speak="${esc(it.word)}" title="朗读">▶ ${esc(it.word)}</button>`).join('')}</div>` : ''}
 ${w.phonetic ? `<div class="phon"><span class="ipa">${esc(w.phonetic)}</span><button type="button" class="speak" data-speak="${esc(w.word)}" title="朗读">▶ 发音</button></div>` : ''}
 <div class="meaning">${richHtml(w.meaning)}</div>
 ${w.mnemonic ? `<div class="mnemonic"><strong>记忆法</strong><div class="rich">${richHtml(w.mnemonic)}</div></div>` : ''}
